@@ -7,11 +7,13 @@ import type { ErrorModelo, ModeloLLM, PeticionModelo, RespuestaLLM, RolModelo, T
 export type OpcionesClasificar = {
   // Tiempo máximo de cada llamada
   intentoMs: number;
+  // Tiempo máximo de la primera: si el principal se cuelga, se pasa pronto al de reserva
+  primerIntentoMs?: number;
   // Tiempo máximo de todo el correo, segunda opinión incluida
   presupuestoMs: number;
 };
 
-export const OPCIONES_POR_DEFECTO: OpcionesClasificar = { intentoMs: 25_000, presupuestoMs: 100_000 };
+export const OPCIONES_POR_DEFECTO: OpcionesClasificar = { primerIntentoMs: 15_000, intentoMs: 25_000, presupuestoMs: 100_000 };
 
 export type DependenciasClasificar = {
   modelo: ModeloLLM;
@@ -81,7 +83,7 @@ export async function clasificarCorreo(
   let tokens: Tokens = { entrada: 0, salida: 0 };
 
   // Cada llamada pide turno antes: también los reintentos y la segunda opinión.
-  async function llamar(rol: RolModelo, razonamiento: PeticionModelo["razonamiento"]): Promise<RespuestaLLM> {
+  async function llamar(rol: RolModelo, razonamiento: PeticionModelo["razonamiento"], tope = opciones.intentoMs): Promise<RespuestaLLM> {
     try {
       if (!(await dependencias.turnos.esperarTurno(presupuesto))) {
         return { ok: false, error: { tipo: "tiempo_agotado" }, modelo: rol };
@@ -92,7 +94,7 @@ export async function clasificarCorreo(
         razonamiento,
         instrucciones: INSTRUCCIONES,
         entrada,
-        señal: AbortSignal.any([presupuesto, AbortSignal.timeout(opciones.intentoMs)]),
+        señal: AbortSignal.any([presupuesto, AbortSignal.timeout(tope)]),
       });
       if (respuesta.ok) tokens = { entrada: tokens.entrada + respuesta.tokens.entrada, salida: tokens.salida + respuesta.tokens.salida };
       return respuesta;
@@ -120,7 +122,7 @@ export async function clasificarCorreo(
     if (presupuesto.aborted) break;
     rolAnterior = rol;
     intentos += 1;
-    const llamada = await llamar(rol, "ninguno");
+    const llamada = await llamar(rol, "ninguno", intentos === 1 ? Math.min(opciones.primerIntentoMs ?? opciones.intentoMs, opciones.intentoMs) : undefined);
     if (llamada.ok) {
       primera = voto("primera", llamada.modelo, llamada.respuesta, correo);
       rolPrimera = rol;
