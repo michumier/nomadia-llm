@@ -40,3 +40,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Archivos de instrucciones de herramientas de IA: no son parte del repositorio
+AGENTS.md
+CLAUDE.md
