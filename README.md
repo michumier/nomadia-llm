@@ -1,13 +1,114 @@
 # Nomadia · Mesa de soporte
 
-Clasifica con un LLM los correos de soporte de Nomadia Travel y los reparte entre los cuatro equipos responsables.
+Los correos de soporte entran en crudo, un LLM decide qué equipo debe actuar primero y cada responsable los trabaja en su tablero. El administrador lo ve todo, revisa las dudas y corrige.
 
-En construcción.
+**Web:** https://nomadia-llm.vercel.app · **Repositorio:** https://github.com/michumier/nomadia-llm
+
+| Usuario | Correo | Contraseña |
+|---|---|---|
+| Administración | `admin@nomadia.example` | `demo-admin-nomadia` |
+| Lucía Ferrer · Reservas | `lucia@nomadia.example` | `demo-lucia-nomadia` |
+| Marc Oliver · Facturación | `marc@nomadia.example` | `demo-marc-nomadia` |
+| Irene Salas · Incidencias | `irene@nomadia.example` | `demo-irene-nomadia` |
+| Dani Pons · Soporte técnico | `dani@nomadia.example` | `demo-dani-nomadia` |
+
+Son contraseñas públicas, solo para esta demo. El login tiene botones que las rellenan.
+
+## Cómo funciona
+
+```mermaid
+flowchart LR
+  A[JSON o alta manual] --> B[(Cola en Postgres)]
+  B --> C{LLM + esquema zod}
+  C -- válida --> D[Responsable según la tabla categories]
+  D --> E[Tablero, en «Nuevo»]
+  C -- confianza baja --> F[Segunda opinión: mayoría de 3] --> D
+  D -- confianza media o baja --> G[Además, revisión del admin]
+  C -- fallo técnico --> H[«Sin clasificar»] -- reintento automático --> B
+```
+
+- **Importar:** desde el panel del admin, con el progreso en directo, o con `npm run importar`. Acepta cualquier JSON con el formato del enunciado. Los correos erróneos se señalan y el resto entra; repetir la importación no duplica; si un id ya existe con otro contenido, se avisa.
+- **Cola:** se procesa en lotes de 5 que se pueden pausar, cerrar y reanudar. Las reservas en la base evitan que dos pestañas clasifiquen el mismo correo.
+- **Código:** `src/nucleo` (reglas, sin dependencias de Supabase ni del proveedor), `src/adaptadores` (Supabase, NVIDIA, web) y `src/montaje.ts`, que los une. Cambiar de proveedor de LLM es cambiar un adaptador.
+
+## El clasificador
+
+**Modelo: Nemotron 3.5 Lightning (30B), en el acceso gratuito de NVIDIA**, con Qwen4 35B de reserva. Busqué un modelo gratuito que devolviera JSON con esquema, y probé tres candidatos:
+
+| Modelo | Prompt | Acierto en los 50 | Qué pasó |
+|---|---|---|---|
+| **Nemotron Lightning** | **v3** | **100 % · 100 % · 100 %** | El elegido: unos 2 s por correo y ningún fallo técnico |
+| Nemotron Lightning | v2 | 98 % · 94 % · 92 % | Confundía bonos y condiciones de cancelación con facturación |
+| Qwen4 35B | v1 | 98 % (una pasada) | Después dejó de responder: queda de reserva |
+| Nemotron Ultra 550B | — | Sin medir | El servicio no estaba disponible |
+
+Cada porcentaje es una pasada completa. **Cómo leer ese 100 %:** es el acierto contra las etiquetas que aprobé, y el prompt se ajustó mirando esos mismos 50 correos. Demuestra que las reglas son coherentes, no que vaya a acertar siempre con correos nuevos. Resultados en `eval/resultados/`; se repite con `npm run eval`.
+
+**Prompt** (`src/nucleo/dominio/prompt.ts`). Define qué entra y qué no en cada equipo, la regla de «quién actúa primero» con sus casos frontera, y seis ejemplos inventados. La primera versión acertaba 49 de 50, pero tenía reglas calcadas de los correos de prueba; se reescribió con reglas generales, aunque al principio acertara menos. No contiene ningún correo del conjunto, y la aplicación nunca lee las etiquetas.
+
+**Esquema** (`clasificacion.ts`). Evidencias → motivo → categoría → alternativa → confianza → urgente → resumen → intento de dar órdenes. El orden es intencionado: el modelo justifica antes de decidir. Las evidencias que no aparecen literalmente en el correo se descartan; las que sí, se subrayan en la carta.
+
+**Confianza.** El modelo siempre propone categoría.
+
+- **Alta:** al tablero.
+- **Media:** al tablero y, además, a la revisión del admin. Es más o menos la mitad de los correos: prefiero que sobre revisión a que falte.
+- **Baja:** dos opiniones más, decide la mayoría y va a revisión.
+
+**Si falla** (caída, tiempo agotado o respuesta que no cumple el esquema), prueba otra vez y con el modelo de reserva. Si no hay manera, el ticket queda «Sin clasificar» y se reintenta solo durante 24 h, o cuando el admin quiera.
+
+**Correos que dan órdenes al modelo** (MAIL-017). El correo va escapado y marcado como dato, y el modelo no tiene herramientas: solo devuelve una clasificación. Si detecta un intento, el ticket va siempre a revisión.
+
+## Decisiones ante ambigüedades
+
+- **Dos equipos implicados:** va al que desbloquea antes al cliente; el otro se guarda como alternativa. En MAIL-006 falla el portal, pero lo urgente es cancelar a mano: Reservas.
+- **MAIL-041:** hay un problema con el hotel, pero aún no han viajado. Lo trato como Reservas; Incidencias empieza cuando el servicio ya debía prestarse.
+- **Corregir la categoría** cambia el responsable y devuelve el ticket a «Nuevo», porque el nuevo responsable no lo ha visto. La propuesta del modelo se conserva.
+- **El admin también puede mover estados;** queda en el historial con su nombre.
+- **«Sin clasificar»** es solo para fallos técnicos, no para dudas.
+
+Más detalle en [docs/DECISIONES.md](docs/DECISIONES.md).
+
+## Seguridad
+
+- **Permisos en la base:** con RLS cada responsable solo lee sus tickets, y nadie puede escribir directamente en las tablas. Los cambios pasan por dos funciones que comprueban quién eres. Hay tests con sesiones reales.
+- **Secretos solo en el servidor.** Registro público cerrado, y topes de tamaño, de altas y de llamadas al LLM por minuto.
+- **Riesgo asumido:** quien use una cuenta de demostración puede cambiar su contraseña. `npm run demo:preparar` las restaura.
 
 ## Arrancar en local
 
+Necesitas Node 22 o superior, Docker y una clave de [NVIDIA](https://build.nvidia.com).
+
 ```bash
-npm install
-cp .env.example .env.local
-npm run dev
+npm ci
+npx supabase start            # crea la base con las migraciones
+cp .env.example .env.local    # claves de `npx supabase status -o env`, la de NVIDIA y los dos modelos:
+                              #   LLM_MODEL=nvidia/nemotron-3.5-lightning-30b-a3b
+                              #   LLM_FALLBACK_MODEL=qwen/qwen4-35b-a3b
+npm run demo:preparar         # 5 usuarios y 4 categorías
+npm run dev                   # http://localhost:3000
 ```
+
+Después, importa desde el panel del admin o con `npm run importar -- otro-archivo.json`. Tests: `npm test` y `npm run test:db` (este vacía la base local).
+
+## Cómo he usado la IA
+
+Lo he desarrollado con Claude Code. La IA ha escrito el código, los tests y el borrador de este README; yo he decidido, revisado y probado.
+
+- **Decidí yo:** modelo de datos y permisos, proveedor, qué hacer con las dudas, las etiquetas, la dirección visual y qué quedaba fuera. Pedí que los fallos se reintentaran solos y una arquitectura hexagonal (aplicada en versión ligera).
+- **Corregí su propuesta** cuando no quería que el admin moviera tickets, y rechacé bloquear el cambio de contraseña de las cuentas de demostración.
+- **Un agente construía y otro revisaba sin tocar el código.** Así aparecieron fallos que los tests no veían: un prompt calcado de los correos de prueba, una evaluación que atribuía al modelo principal aciertos del de reserva, y una comprobación de «otro lo movió antes» que se saltaba con un valor nulo.
+
+## Qué he dejado fuera
+
+- Responder a los clientes o recibir correo real: los correos entran por archivo.
+- Elegir la categoría a mano en un «Sin clasificar»: solo se reintenta.
+- Gestionar usuarios y cambiar responsables desde la interfaz: hoy se hace en la base.
+- Tiempo real, modo oscuro y pantalla de aciertos.
+- Paginación: pensado para cientos de tickets, no para más de 1.000.
+
+## Con más tiempo
+
+1. Medir con correos nuevos, etiquetados por las propias responsables.
+2. Usar las correcciones del admin como medida continua del acierto, y con ellas bajar cuántos van a revisión.
+3. Un proveedor de pago: el acceso gratuito de NVIDIA es para pruebas, y durante el desarrollo dos de los tres modelos dejaron de responder.
+4. Tiempo real en los tableros y paginación.
