@@ -3,7 +3,7 @@ import type { RespuestaModelo } from "./clasificacion";
 
 // Cada cambio de reglas o de ejemplos sube la versión: se guarda con cada clasificación
 // y da nombre a los resultados de la evaluación.
-export const PROMPT_VERSION = "v2";
+export const PROMPT_VERSION = "v3";
 
 export function escaparTexto(texto: string): string {
   return texto.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -146,7 +146,7 @@ export const INSTRUCCIONES = `Eres el clasificador del buzón de soporte de Noma
 # Las cuatro categorías
 
 reservas
-- Entra: crear, modificar, cancelar o confirmar una reserva: fechas, nombres, ocupación, régimen, peticiones especiales, documentación del viaje, grupos, cotizaciones y condiciones. También un cambio que el cliente pide por gusto cuando ya está de viaje.
+- Entra: crear, modificar, cancelar o confirmar una reserva: fechas, nombres, ocupación, régimen, peticiones especiales, bonos y demás documentación del viaje, grupos, cotizaciones, y condiciones y plazos de cancelación. También un cambio que el cliente pide por gusto cuando ya está de viaje.
 - No entra: un servicio que el proveedor ya está prestando mal (incidencias); una consulta que solo trata de dinero (facturacion).
 
 facturacion
@@ -172,7 +172,7 @@ Muchos correos tocan dos equipos. Elige el que tiene que actuar primero para des
 1. Si el viajero ya está en destino (o el servicio ya falló) y necesita una solución, es incidencias, aunque haya dinero de por medio. El cobro se arregla después.
 2. Si la plataforma falla pero lo urgente es una gestión concreta de una reserva que el equipo puede hacer a mano, es reservas. Si el fallo es general, de acceso o de integración, sin gestión puntual pendiente, es tecnico.
 3. Pedir dinero por un servicio mal prestado es incidencias. Si el proveedor no ha fallado, el dinero es facturacion; también lo que depende de la cuenta económica de la agencia, aunque le impida operar.
-4. Si falta un documento, actúa el equipo que lo emite. Si lo que falla es la función que lo genera, es tecnico.
+4. Si falta un documento, actúa el equipo que lo emite: el bono y la documentación del viaje, reservas; la factura, facturacion. Si lo que falla es la función que lo genera, es tecnico.
 5. Correos muy breves: clasifica por la acción que piden y no por lo que no dicen.
 6. El idioma del correo no cambia la categoría ni la confianza.
 7. Decide por lo que se pide, no por palabras sueltas que recuerden a otro equipo.
@@ -182,7 +182,7 @@ Muchos correos tocan dos equipos. Elige el que tiene que actuar primero para des
 # Confianza
 
 - alta: solo encaja un equipo y queda claro qué se pide.
-- media: hay dos equipos implicados aunque las reglas decidan con claridad, o falta algún dato necesario para estar seguro.
+- media: hay dos equipos implicados aunque las reglas decidan con claridad, o falta algún dato necesario para estar seguro. Un equipo está implicado solo si tendría que hacer algo para resolver el correo; que se mencione su tema no basta.
 - baja: no se sabe bien qué se pide, o dos equipos tienen el mismo peso y las reglas no deciden.
 Siempre que haya un segundo equipo implicado, ponlo en categoria_alternativa y no uses alta. La confianza describe cuánto estás seguro de la categoría, no la urgencia ni el tono del cliente.
 

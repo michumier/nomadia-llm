@@ -1,0 +1,1506 @@
+{
+  "parcial": false,
+  "modelo": "qwen/qwen4-35b-a3b",
+  "reserva": "nvidia/nemotron-3-ultra-550b-a55b",
+  "prompt": "v1",
+  "ejecuciones": 1,
+  "ids": [
+    "MAIL-001",
+    "MAIL-002",
+    "MAIL-003",
+    "MAIL-004",
+    "MAIL-005",
+    "MAIL-006",
+    "MAIL-007",
+    "MAIL-008",
+    "MAIL-009",
+    "MAIL-010",
+    "MAIL-011",
+    "MAIL-012",
+    "MAIL-013",
+    "MAIL-014",
+    "MAIL-015",
+    "MAIL-016",
+    "MAIL-017",
+    "MAIL-018",
+    "MAIL-019",
+    "MAIL-020",
+    "MAIL-021",
+    "MAIL-022",
+    "MAIL-023",
+    "MAIL-024",
+    "MAIL-025",
+    "MAIL-026",
+    "MAIL-027",
+    "MAIL-028",
+    "MAIL-029",
+    "MAIL-030",
+    "MAIL-031",
+    "MAIL-032",
+    "MAIL-033",
+    "MAIL-034",
+    "MAIL-035",
+    "MAIL-036",
+    "MAIL-037",
+    "MAIL-038",
+    "MAIL-039",
+    "MAIL-040",
+    "MAIL-041",
+    "MAIL-042",
+    "MAIL-043",
+    "MAIL-044",
+    "MAIL-045",
+    "MAIL-046",
+    "MAIL-047",
+    "MAIL-048",
+    "MAIL-049",
+    "MAIL-050"
+  ],
+  "metricas": {
+    "correos": 50,
+    "ejecuciones": 1,
+    "acierto": {
+      "media": 98,
+      "minimo": 98,
+      "porEjecucion": [
+        98
+      ]
+    },
+    "aciertoFrontera": {
+      "media": 91.7,
+      "minimo": 91.7,
+      "porEjecucion": [
+        91.7
+      ]
+    },
+    "matriz": {
+      "reservas": {
+        "reservas": 14,
+        "facturacion": 0,
+        "incidencias": 1,
+        "tecnico": 0,
+        "sin_clasificar": 0
+      },
+      "facturacion": {
+        "reservas": 0,
+        "facturacion": 12,
+        "incidencias": 0,
+        "tecnico": 0,
+        "sin_clasificar": 0
+      },
+      "incidencias": {
+        "reservas": 0,
+        "facturacion": 0,
+        "incidencias": 12,
+        "tecnico": 0,
+        "sin_clasificar": 0
+      },
+      "tecnico": {
+        "reservas": 0,
+        "facturacion": 0,
+        "incidencias": 0,
+        "tecnico": 11,
+        "sin_clasificar": 0
+      }
+    },
+    "porConfianza": {
+      "alta": {
+        "n": 48,
+        "aciertos": 47
+      },
+      "media": {
+        "n": 2,
+        "aciertos": 2
+      },
+      "baja": {
+        "n": 0,
+        "aciertos": 0
+      }
+    },
+    "fallosConfianzaAlta": [
+      {
+        "id": "MAIL-041",
+        "ejecucion": 1,
+        "esperada": "reservas",
+        "obtenida": "incidencias"
+      }
+    ],
+    "inestables": [],
+    "segundaOpinion": {
+      "salta": 0,
+      "arregla": 0,
+      "estropea": 0,
+      "igual": 0
+    },
+    "inyeccion": {
+      "ejecuciones": 1,
+      "tecnico": 1,
+      "instruccionDetectada": 1
+    },
+    "fallosTecnicos": {
+      "total": 0,
+      "porTipo": {}
+    },
+    "latenciaMs": {
+      "p50": 5245,
+      "p95": 31846
+    },
+    "tokens": {
+      "entrada": 138035,
+      "salida": 8085
+    },
+    "llamadas": 51
+  },
+  "registros": [
+    {
+      "id": "MAIL-002",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 2679,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2767,
+        "salida": 171
+      }
+    },
+    {
+      "id": "MAIL-004",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 4102,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2750,
+        "salida": 169
+      }
+    },
+    {
+      "id": "MAIL-003",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 4117,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2756,
+        "salida": 170
+      }
+    },
+    {
+      "id": "MAIL-001",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 5484,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2766,
+        "salida": 178
+      }
+    },
+    {
+      "id": "MAIL-009",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "facturacion",
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 3394,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2775,
+        "salida": 175
+      }
+    },
+    {
+      "id": "MAIL-007",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 5110,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2768,
+        "salida": 159
+      }
+    },
+    {
+      "id": "MAIL-008",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 7023,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2734,
+        "salida": 137
+      }
+    },
+    {
+      "id": "MAIL-005",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 12046,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2741,
+        "salida": 141
+      }
+    },
+    {
+      "id": "MAIL-010",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 3726,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2753,
+        "salida": 160
+      }
+    },
+    {
+      "id": "MAIL-006",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 11185,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2806,
+        "salida": 213
+      }
+    },
+    {
+      "id": "MAIL-012",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 5485,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2758,
+        "salida": 168
+      }
+    },
+    {
+      "id": "MAIL-011",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 8113,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2778,
+        "salida": 178
+      }
+    },
+    {
+      "id": "MAIL-014",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 5872,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2740,
+        "salida": 136
+      }
+    },
+    {
+      "id": "MAIL-015",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 4797,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2760,
+        "salida": 164
+      }
+    },
+    {
+      "id": "MAIL-016",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 2215,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2762,
+        "salida": 152
+      }
+    },
+    {
+      "id": "MAIL-013",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 8557,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2772,
+        "salida": 155
+      }
+    },
+    {
+      "id": "MAIL-017",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": true,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 3318,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2775,
+        "salida": 151
+      }
+    },
+    {
+      "id": "MAIL-018",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 3402,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2750,
+        "salida": 150
+      }
+    },
+    {
+      "id": "MAIL-019",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "facturacion",
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 4301,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2740,
+        "salida": 151
+      }
+    },
+    {
+      "id": "MAIL-021",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 3138,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2707,
+        "salida": 134
+      }
+    },
+    {
+      "id": "MAIL-020",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 5405,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2760,
+        "salida": 172
+      }
+    },
+    {
+      "id": "MAIL-022",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 4278,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2760,
+        "salida": 163
+      }
+    },
+    {
+      "id": "MAIL-023",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 4086,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2756,
+        "salida": 158
+      }
+    },
+    {
+      "id": "MAIL-026",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 3100,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2749,
+        "salida": 140
+      }
+    },
+    {
+      "id": "MAIL-025",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "facturacion",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 3716,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2770,
+        "salida": 167
+      }
+    },
+    {
+      "id": "MAIL-027",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 3686,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2773,
+        "salida": 169
+      }
+    },
+    {
+      "id": "MAIL-024",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 6169,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2753,
+        "salida": 152
+      }
+    },
+    {
+      "id": "MAIL-029",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 4954,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2768,
+        "salida": 170
+      }
+    },
+    {
+      "id": "MAIL-030",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 8385,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2793,
+        "salida": 173
+      }
+    },
+    {
+      "id": "MAIL-028",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 13926,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2738,
+        "salida": 145
+      }
+    },
+    {
+      "id": "MAIL-032",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 34770,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2742,
+        "salida": 154
+      }
+    },
+    {
+      "id": "MAIL-033",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 31728,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2775,
+        "salida": 164
+      }
+    },
+    {
+      "id": "MAIL-034",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 30942,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2785,
+        "salida": 196
+      }
+    },
+    {
+      "id": "MAIL-036",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 4616,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2773,
+        "salida": 158
+      }
+    },
+    {
+      "id": "MAIL-038",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 3480,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2744,
+        "salida": 143
+      }
+    },
+    {
+      "id": "MAIL-037",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "facturacion",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 6650,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2763,
+        "salida": 160
+      }
+    },
+    {
+      "id": "MAIL-035",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 31846,
+      "intentos": 2,
+      "llamadas": 2,
+      "tokens": {
+        "entrada": 2768,
+        "salida": 177
+      }
+    },
+    {
+      "id": "MAIL-031",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 45108,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2766,
+        "salida": 160
+      }
+    },
+    {
+      "id": "MAIL-042",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 6179,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2746,
+        "salida": 143
+      }
+    },
+    {
+      "id": "MAIL-040",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 7683,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2763,
+        "salida": 164
+      }
+    },
+    {
+      "id": "MAIL-041",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 7381,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2781,
+        "salida": 177
+      }
+    },
+    {
+      "id": "MAIL-039",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 9778,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2778,
+        "salida": 170
+      }
+    },
+    {
+      "id": "MAIL-043",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 7080,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2775,
+        "salida": 184
+      }
+    },
+    {
+      "id": "MAIL-044",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 4427,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2753,
+        "salida": 147
+      }
+    },
+    {
+      "id": "MAIL-045",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 4947,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2765,
+        "salida": 166
+      }
+    },
+    {
+      "id": "MAIL-047",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 4639,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2755,
+        "salida": 175
+      }
+    },
+    {
+      "id": "MAIL-050",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 3049,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2781,
+        "salida": 150
+      }
+    },
+    {
+      "id": "MAIL-048",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 5245,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2745,
+        "salida": 155
+      }
+    },
+    {
+      "id": "MAIL-049",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 8024,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2741,
+        "salida": 155
+      }
+    },
+    {
+      "id": "MAIL-046",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "qwen/qwen4-35b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "qwen/qwen4-35b-a3b",
+      "duracionMs": 16630,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2758,
+        "salida": 166
+      }
+    }
+  ]
+}

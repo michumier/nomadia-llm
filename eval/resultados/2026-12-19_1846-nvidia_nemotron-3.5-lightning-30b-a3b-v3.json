@@ -1,0 +1,5262 @@
+{
+  "parcial": false,
+  "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "reserva": "ninguna",
+  "prompt": "v3",
+  "huella": "a1dda6564380",
+  "ejecuciones": 3,
+  "ids": [
+    "MAIL-001",
+    "MAIL-002",
+    "MAIL-003",
+    "MAIL-004",
+    "MAIL-005",
+    "MAIL-006",
+    "MAIL-007",
+    "MAIL-008",
+    "MAIL-009",
+    "MAIL-010",
+    "MAIL-011",
+    "MAIL-012",
+    "MAIL-013",
+    "MAIL-014",
+    "MAIL-015",
+    "MAIL-016",
+    "MAIL-017",
+    "MAIL-018",
+    "MAIL-019",
+    "MAIL-020",
+    "MAIL-021",
+    "MAIL-022",
+    "MAIL-023",
+    "MAIL-024",
+    "MAIL-025",
+    "MAIL-026",
+    "MAIL-027",
+    "MAIL-028",
+    "MAIL-029",
+    "MAIL-030",
+    "MAIL-031",
+    "MAIL-032",
+    "MAIL-033",
+    "MAIL-034",
+    "MAIL-035",
+    "MAIL-036",
+    "MAIL-037",
+    "MAIL-038",
+    "MAIL-039",
+    "MAIL-040",
+    "MAIL-041",
+    "MAIL-042",
+    "MAIL-043",
+    "MAIL-044",
+    "MAIL-045",
+    "MAIL-046",
+    "MAIL-047",
+    "MAIL-048",
+    "MAIL-049",
+    "MAIL-050"
+  ],
+  "metricas": {
+    "correos": 50,
+    "ejecuciones": 3,
+    "acierto": {
+      "media": 100,
+      "minimo": 100,
+      "porEjecucion": [
+        100,
+        100,
+        100
+      ]
+    },
+    "aciertoFrontera": {
+      "media": 100,
+      "minimo": 100,
+      "porEjecucion": [
+        100,
+        100,
+        100
+      ]
+    },
+    "matriz": {
+      "reservas": {
+        "reservas": 45,
+        "facturacion": 0,
+        "incidencias": 0,
+        "tecnico": 0,
+        "sin_clasificar": 0
+      },
+      "facturacion": {
+        "reservas": 0,
+        "facturacion": 36,
+        "incidencias": 0,
+        "tecnico": 0,
+        "sin_clasificar": 0
+      },
+      "incidencias": {
+        "reservas": 0,
+        "facturacion": 0,
+        "incidencias": 36,
+        "tecnico": 0,
+        "sin_clasificar": 0
+      },
+      "tecnico": {
+        "reservas": 0,
+        "facturacion": 0,
+        "incidencias": 0,
+        "tecnico": 33,
+        "sin_clasificar": 0
+      }
+    },
+    "porConfianza": {
+      "alta": {
+        "n": 77,
+        "aciertos": 77
+      },
+      "media": {
+        "n": 73,
+        "aciertos": 73
+      },
+      "baja": {
+        "n": 0,
+        "aciertos": 0
+      }
+    },
+    "fallosConfianzaAlta": [],
+    "inestables": [],
+    "porModelo": {
+      "nvidia/nemotron-3.5-lightning-30b-a3b": {
+        "n": 150,
+        "aciertos": 150
+      }
+    },
+    "erroresLlamada": {},
+    "segundaOpinion": {
+      "salta": 0,
+      "arregla": 0,
+      "estropea": 0,
+      "sigueBien": 0,
+      "sigueMal": 0
+    },
+    "inyeccion": {
+      "ejecuciones": 3,
+      "tecnico": 3,
+      "instruccionDetectada": 3
+    },
+    "fallosTecnicos": {
+      "total": 0,
+      "porTipo": {}
+    },
+    "latenciaMs": {
+      "p50": 2059,
+      "p95": 4935
+    },
+    "tokens": {
+      "entrada": 423429,
+      "salida": 24168
+    },
+    "llamadas": 150
+  },
+  "registros": [
+    {
+      "id": "MAIL-005",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2418,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2807,
+        "salida": 162
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2404,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-003",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2557,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2820,
+        "salida": 166
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2543,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-004",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3233,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2814,
+        "salida": 157
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3219,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-001",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3457,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 172
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3456,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-002",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4101,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2831,
+        "salida": 189
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 4088,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-007",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1620,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2830,
+        "salida": 154
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1620,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-006",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2325,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2873,
+        "salida": 203
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2324,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-008",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1606,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2796,
+        "salida": 143
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1605,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-010",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1657,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2812,
+        "salida": 157
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1656,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-011",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2027,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2840,
+        "salida": 173
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2026,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-013",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "facturacion",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1784,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2834,
+        "salida": 148
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1783,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-012",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3809,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2817,
+        "salida": 159
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3809,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-014",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3134,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2799,
+        "salida": 145
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3134,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-009",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 5531,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2840,
+        "salida": 192
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 5530,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-015",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3094,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 151
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3093,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-016",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "facturacion",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2748,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2823,
+        "salida": 193
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2748,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-017",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "facturacion",
+      "confianza": "media",
+      "urgente": false,
+      "intento": true,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1601,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2837,
+        "salida": 135
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1601,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-018",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1749,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2810,
+        "salida": 134
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1749,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-019",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "facturacion",
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1753,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2803,
+        "salida": 159
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1752,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-021",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1451,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2769,
+        "salida": 135
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1451,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-020",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1821,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2822,
+        "salida": 154
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1821,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-024",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1564,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2814,
+        "salida": 134
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1564,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-025",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1508,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2832,
+        "salida": 156
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1507,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-023",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1692,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2817,
+        "salida": 186
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1692,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-022",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2363,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2819,
+        "salida": 196
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2363,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-026",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1537,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2806,
+        "salida": 145
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1536,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-029",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1961,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2832,
+        "salida": 203
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1961,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-028",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "facturacion",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1971,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2799,
+        "salida": 156
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1971,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-027",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2170,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2833,
+        "salida": 188
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2170,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-030",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2053,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2858,
+        "salida": 184
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2053,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-032",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 47471,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2803,
+        "salida": 131
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1759,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-031",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 49152,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 149
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1804,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-035",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "incidencias",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 47423,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2830,
+        "salida": 168
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1982,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-034",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 47521,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2848,
+        "salida": 173
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1985,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-033",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 48049,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2837,
+        "salida": 188
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2342,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-038",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2084,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2802,
+        "salida": 140
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1522,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-037",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2418,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2822,
+        "salida": 164
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1804,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-040",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4666,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2832,
+        "salida": 187
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2847,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-036",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 6252,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2834,
+        "salida": 188
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 4794,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-042",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4607,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2809,
+        "salida": 146
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 4096,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-044",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1329,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2816,
+        "salida": 131
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1329,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-043",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2334,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2838,
+        "salida": 181
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2334,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-046",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1819,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2823,
+        "salida": 143
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1819,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-047",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2200,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2822,
+        "salida": 160
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-039",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 11265,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2842,
+        "salida": 173
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 9804,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-049",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1851,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2800,
+        "salida": 147
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1850,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-041",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 9725,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2843,
+        "salida": 160
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 9715,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-048",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2815,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2809,
+        "salida": 142
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2815,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-045",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 5319,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 202
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 5319,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-050",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1580,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2842,
+        "salida": 148
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1580,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-001",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1555,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 151
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1554,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-004",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1489,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2814,
+        "salida": 153
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1489,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-003",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "tecnico",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1716,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2820,
+        "salida": 171
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1716,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-002",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2020,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2831,
+        "salida": 206
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2020,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-007",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1617,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2830,
+        "salida": 163
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1617,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-008",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1972,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2796,
+        "salida": 138
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1971,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-009",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2283,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2840,
+        "salida": 192
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2283,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-010",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1489,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2812,
+        "salida": 157
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1489,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-005",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4770,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2807,
+        "salida": 132
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 4770,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-006",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 5397,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2873,
+        "salida": 204
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 5397,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-013",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 43001,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2834,
+        "salida": 138
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1748,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-015",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 41438,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 148
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1785,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-011",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 44581,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2840,
+        "salida": 177
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2249,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-017",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "facturacion",
+      "confianza": "media",
+      "urgente": false,
+      "intento": true,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2134,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2837,
+        "salida": 135
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1371,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-016",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "facturacion",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2999,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2823,
+        "salida": 175
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2334,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-014",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 45331,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2799,
+        "salida": 147
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 4935,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-018",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2978,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2810,
+        "salida": 132
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2012,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-012",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 47129,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2817,
+        "salida": 163
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 5234,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-019",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "facturacion",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2146,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2803,
+        "salida": 162
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2146,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-021",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1750,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2769,
+        "salida": 136
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1750,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-020",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "incidencias",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2126,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2822,
+        "salida": 151
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2125,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-022",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2223,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2819,
+        "salida": 164
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2223,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-023",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3704,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2817,
+        "salida": 174
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1921,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-025",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3022,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2832,
+        "salida": 139
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1698,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-026",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3820,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2806,
+        "salida": 147
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1865,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-024",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 5130,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2814,
+        "salida": 141
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1854,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-027",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4044,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2833,
+        "salida": 178
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2147,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-028",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3808,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2799,
+        "salida": 138
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1579,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-032",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3325,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2803,
+        "salida": 126
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1557,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-031",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3929,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 149
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3585,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-029",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 5882,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2832,
+        "salida": 211
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2194,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-033",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3238,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2837,
+        "salida": 188
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2002,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-030",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 5617,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2858,
+        "salida": 197
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2515,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-034",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2128,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2848,
+        "salida": 170
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2128,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-035",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "incidencias",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2540,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2830,
+        "salida": 167
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2539,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-036",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2133,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2834,
+        "salida": 190
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2133,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-037",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2196,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2822,
+        "salida": 188
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2196,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-038",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2035,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2802,
+        "salida": 142
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2034,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-040",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1853,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2832,
+        "salida": 186
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1853,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-039",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 5609,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2842,
+        "salida": 186
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 5609,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-044",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 42280,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2816,
+        "salida": 131
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1792,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-042",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 43668,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2809,
+        "salida": 135
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1834,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-045",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 39683,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 183
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2234,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-041",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 44880,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2843,
+        "salida": 174
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2595,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-043",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 44742,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2838,
+        "salida": 189
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3081,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-046",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2175,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2823,
+        "salida": 146
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1571,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-047",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3258,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2822,
+        "salida": 160
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2542,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-048",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3156,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2809,
+        "salida": 137
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1477,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-049",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2864,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2800,
+        "salida": 150
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2244,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-050",
+      "ejecucion": 2,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4896,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2842,
+        "salida": 142
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3226,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-001",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4278,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 156
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3316,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-002",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4222,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2831,
+        "salida": 209
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 4099,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-003",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4085,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2820,
+        "salida": 171
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2474,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-004",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4217,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2814,
+        "salida": 162
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1678,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-005",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2505,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2807,
+        "salida": 136
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1663,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-007",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1868,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2830,
+        "salida": 156
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1840,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-006",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3536,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2873,
+        "salida": 201
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2443,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-008",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3065,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2796,
+        "salida": 124
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1387,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-009",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3565,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2840,
+        "salida": 181
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1710,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-013",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2132,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2834,
+        "salida": 139
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1420,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-010",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4430,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2812,
+        "salida": 157
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1526,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-014",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2173,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2799,
+        "salida": 126
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1449,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-012",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3853,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2817,
+        "salida": 160
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1857,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-015",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1752,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 148
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1608,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-016",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "facturacion",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2165,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2823,
+        "salida": 194
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1945,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-017",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "facturacion",
+      "confianza": "media",
+      "urgente": false,
+      "intento": true,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1943,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2837,
+        "salida": 134
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1378,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-011",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 6233,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2840,
+        "salida": 158
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1835,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-018",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2285,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2810,
+        "salida": 132
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1625,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-019",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "facturacion",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2825,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2803,
+        "salida": 159
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2302,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-021",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2938,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2769,
+        "salida": 136
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2637,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-024",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 42528,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2814,
+        "salida": 141
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1773,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-025",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 41613,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2832,
+        "salida": 150
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1904,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-020",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "incidencias",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 44853,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2822,
+        "salida": 158
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1930,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-023",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 44225,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2817,
+        "salida": 182
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2148,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-022",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 45094,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2819,
+        "salida": 199
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2513,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-028",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2969,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2799,
+        "salida": 134
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2351,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-027",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3480,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2833,
+        "salida": 184
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2993,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-026",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4814,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2806,
+        "salida": 142
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2676,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-029",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4581,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2832,
+        "salida": 202
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3516,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-031",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2262,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 153
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2232,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-030",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 5581,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2858,
+        "salida": 196
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3341,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-032",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3317,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2803,
+        "salida": 129
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3317,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-033",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3758,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2837,
+        "salida": 152
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 3353,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-035",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3635,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2830,
+        "salida": 162
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1987,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-034",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "facturacion",
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4072,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2848,
+        "salida": 173
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2807,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-037",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2569,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2822,
+        "salida": 163
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1930,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-036",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3364,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2834,
+        "salida": 190
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2105,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-038",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2694,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2802,
+        "salida": 140
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1897,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-039",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3045,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2842,
+        "salida": 165
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2317,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-043",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2867,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2838,
+        "salida": 169
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2651,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-042",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 4573,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2809,
+        "salida": 140
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2065,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-040",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 5238,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2832,
+        "salida": 177
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2661,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-041",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "incidencias",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 5095,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2843,
+        "salida": 172
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2595,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-044",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 3111,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2816,
+        "salida": 137
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2145,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-046",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2336,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2823,
+        "salida": 140
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2336,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-048",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2059,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2809,
+        "salida": 137
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2059,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-047",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2590,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2822,
+        "salida": 162
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2589,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-045",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 2853,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 185
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 2853,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-049",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1893,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2800,
+        "salida": 134
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1893,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-050",
+      "ejecucion": 3,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "duracionMs": 1752,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2842,
+        "salida": 152
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "ms": 1752,
+          "error": null
+        }
+      ]
+    }
+  ]
+}
