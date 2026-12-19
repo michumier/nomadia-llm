@@ -1,6 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
+import { cache } from "react";
 import { redirect } from "next/navigation";
 import { rutaInicial, type Rol } from "@/nucleo/dominio/acceso";
 import type { Database } from "./database.types";
@@ -37,7 +38,8 @@ export type Sesion = {
 // y, si el proyecto usa claves asimétricas, contra sus claves públicas sin llamar a la red.
 // No comprueba si la sesión se cerró en otro sitio: el token vale hasta que caduca (1 h por defecto).
 // Por eso cerrar sesión borra las cookies de este navegador y, aun así, los datos los protege RLS.
-export async function obtenerSesion(): Promise<Sesion | null> {
+// `cache` la comprueba una sola vez por petición: el layout y la página la piden los dos.
+export const obtenerSesion = cache(async (): Promise<Sesion | null> => {
   const supabase = await crearClienteServidor();
   const { data, error } = await supabase.auth.getClaims();
   if (error || !data) {
@@ -45,7 +47,7 @@ export async function obtenerSesion(): Promise<Sesion | null> {
   }
   const perfil = await leerPerfil(supabase, data.claims.sub);
   return perfil ? { supabase, perfil } : null;
-}
+});
 
 // Para páginas y acciones: sin sesión, al login; con otro rol, a su inicio.
 export async function exigirSesion(rol: Rol): Promise<Sesion> {
