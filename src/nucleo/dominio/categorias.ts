@@ -10,3 +10,15 @@ export const NOMBRE_CATEGORIA: Readonly<Record<Categoria, string>> = {
   incidencias: "Incidencias en destino",
   tecnico: "Acceso y soporte técnico",
 };
+
+export function esCategoria(valor: unknown): valor is Categoria {
+  return typeof valor === "string" && (CATEGORIAS as readonly string[]).includes(valor);
+}
+
+// Para botones y filtros, donde el nombre completo no cabe
+export const NOMBRE_CORTO_CATEGORIA: Readonly<Record<Categoria, string>> = {
+  reservas: "Reservas",
+  facturacion: "Facturación",
+  incidencias: "Incidencias",
+  tecnico: "Técnico",
+};
