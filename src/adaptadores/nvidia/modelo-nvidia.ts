@@ -13,7 +13,6 @@ export type ConfigNvidia = {
   modeloPrincipal: string;
   modeloReserva: string;
   baseURL?: string;
-  maxTokensSalida?: number;
 };
 
 export type Entorno = Readonly<Record<string, string | undefined>>;
@@ -59,7 +58,7 @@ function traducirError(error: unknown, señal: AbortSignal): ErrorModelo {
 }
 
 // Separado de la creación del proveedor para poder probarlo con el modelo simulado del AI SDK.
-export function crearModeloLLM(modelos: ModelosPorRol, maxTokensSalida = MAX_TOKENS_SALIDA): ModeloLLM {
+export function crearModeloLLM(modelos: ModelosPorRol): ModeloLLM {
   return {
     async consultar(peticion: PeticionModelo) {
       const { nombre, modelo } = modelos[peticion.rol];
@@ -71,7 +70,7 @@ export function crearModeloLLM(modelos: ModelosPorRol, maxTokensSalida = MAX_TOK
           instructions: peticion.instrucciones,
           prompt: peticion.entrada,
           temperature: 0,
-          maxOutputTokens: profundo ? Math.max(maxTokensSalida, MAX_TOKENS_SALIDA_PROFUNDO) : maxTokensSalida,
+          maxOutputTokens: profundo ? MAX_TOKENS_SALIDA_PROFUNDO : MAX_TOKENS_SALIDA,
           // Los reintentos los lleva clasificarCorreo: si se sumaran, una avería multiplicaría las llamadas
           maxRetries: 0,
           abortSignal: peticion.señal,
@@ -103,6 +102,5 @@ export function crearModeloNvidia(config: ConfigNvidia): ModeloLLM {
       principal: { nombre: config.modeloPrincipal, modelo: nvidia(config.modeloPrincipal) },
       reserva: { nombre: config.modeloReserva, modelo: nvidia(config.modeloReserva) },
     },
-    config.maxTokensSalida,
   );
 }
