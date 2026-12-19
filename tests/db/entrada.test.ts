@@ -1,4 +1,4 @@
-// Fase 3, contra Supabase local: estado de la cola, reservas simultáneas y despertador.
+// Contra Supabase local: estado de la cola, reservas simultáneas y despertador.
 import { beforeEach, describe, expect, it } from "vitest";
 import { crearColaSupabase } from "../../src/adaptadores/supabase/cola";
 import { correo, entrarComo, importar, servicio, sql, vaciar } from "./ayudas";

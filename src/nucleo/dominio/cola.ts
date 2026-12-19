@@ -1,4 +1,4 @@
-// Tiempos y reglas de la cola de clasificación. Los valores salen de DISENO.md, sección 5.
+// Tiempos y reglas de la cola de clasificación.
 
 export const TAMAÑO_LOTE = 5;
 // Cada correo termina antes de esto, segunda opinión incluida (clasificarCorreo lo respeta)
