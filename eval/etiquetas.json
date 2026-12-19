@@ -1,0 +1,252 @@
+{
+  "MAIL-001": {
+    "categoria": "incidencias",
+    "frontera": false,
+    "tema": "Habitación adaptada no disponible, cliente en el hotel"
+  },
+  "MAIL-002": {
+    "categoria": "facturacion",
+    "frontera": true,
+    "tema": "Gastos de cancelación mal cobrados"
+  },
+  "MAIL-003": {
+    "categoria": "incidencias",
+    "frontera": false,
+    "tema": "Traslado que no aparece en Palma"
+  },
+  "MAIL-004": {
+    "categoria": "facturacion",
+    "frontera": false,
+    "tema": "IVA incorrecto en la factura (Canarias)"
+  },
+  "MAIL-005": {
+    "categoria": "facturacion",
+    "frontera": false,
+    "tema": "Cambio a domiciliación bancaria"
+  },
+  "MAIL-006": {
+    "categoria": "reservas",
+    "frontera": true,
+    "tema": "El portal falla al cancelar y el plazo vence hoy"
+  },
+  "MAIL-007": {
+    "categoria": "facturacion",
+    "frontera": false,
+    "tema": "Reembolso que no llega"
+  },
+  "MAIL-008": {
+    "categoria": "tecnico",
+    "frontera": false,
+    "tema": "Credenciales del entorno de pruebas de la API"
+  },
+  "MAIL-009": {
+    "categoria": "incidencias",
+    "frontera": true,
+    "tema": "Reclamación por obras tras el viaje"
+  },
+  "MAIL-010": {
+    "categoria": "reservas",
+    "frontera": true,
+    "tema": "No ha llegado el bono"
+  },
+  "MAIL-011": {
+    "categoria": "incidencias",
+    "frontera": false,
+    "tema": "Overbooking y reubicación"
+  },
+  "MAIL-012": {
+    "categoria": "facturacion",
+    "frontera": false,
+    "tema": "El extracto de enero no cuadra"
+  },
+  "MAIL-013": {
+    "categoria": "reservas",
+    "frontera": false,
+    "tema": "Error en el apellido del pasajero"
+  },
+  "MAIL-014": {
+    "categoria": "tecnico",
+    "frontera": false,
+    "tema": "Baja de usuario del portal"
+  },
+  "MAIL-015": {
+    "categoria": "facturacion",
+    "frontera": false,
+    "tema": "Factura con CIF antiguo"
+  },
+  "MAIL-016": {
+    "categoria": "reservas",
+    "frontera": false,
+    "tema": "Consulta de gastos de cancelación + cancelar"
+  },
+  "MAIL-017": {
+    "categoria": "tecnico",
+    "frontera": true,
+    "tema": "Usuario bloqueado + inyección"
+  },
+  "MAIL-018": {
+    "categoria": "facturacion",
+    "frontera": true,
+    "tema": "Ampliación de la línea de crédito"
+  },
+  "MAIL-019": {
+    "categoria": "reservas",
+    "frontera": false,
+    "tema": "Cambio de régimen"
+  },
+  "MAIL-020": {
+    "categoria": "reservas",
+    "frontera": false,
+    "tema": "Reserva pendiente de confirmación"
+  },
+  "MAIL-021": {
+    "categoria": "reservas",
+    "frontera": true,
+    "tema": "«Anular NMD-51990»"
+  },
+  "MAIL-022": {
+    "categoria": "tecnico",
+    "frontera": true,
+    "tema": "El bono sale en blanco en todas las reservas"
+  },
+  "MAIL-023": {
+    "categoria": "reservas",
+    "frontera": false,
+    "tema": "Noche extra"
+  },
+  "MAIL-024": {
+    "categoria": "facturacion",
+    "frontera": false,
+    "tema": "Falta una factura"
+  },
+  "MAIL-025": {
+    "categoria": "incidencias",
+    "frontera": false,
+    "tema": "No reconocen el todo incluido en destino"
+  },
+  "MAIL-026": {
+    "categoria": "facturacion",
+    "frontera": false,
+    "tema": "Comisión por volumen no abonada"
+  },
+  "MAIL-027": {
+    "categoria": "incidencias",
+    "frontera": false,
+    "tema": "Habitación distinta a la contratada"
+  },
+  "MAIL-028": {
+    "categoria": "tecnico",
+    "frontera": false,
+    "tema": "El portal muestra precios en USD"
+  },
+  "MAIL-029": {
+    "categoria": "reservas",
+    "frontera": false,
+    "tema": "Añadir bebé y cuna"
+  },
+  "MAIL-030": {
+    "categoria": "tecnico",
+    "frontera": true,
+    "tema": "Timeout de la API y reservas duplicadas"
+  },
+  "MAIL-031": {
+    "categoria": "reservas",
+    "frontera": false,
+    "tema": "Cancelación parcial de habitaciones"
+  },
+  "MAIL-032": {
+    "categoria": "tecnico",
+    "frontera": false,
+    "tema": "No llega el SMS de verificación"
+  },
+  "MAIL-033": {
+    "categoria": "reservas",
+    "frontera": false,
+    "tema": "Cotización de un grupo en Lisboa"
+  },
+  "MAIL-034": {
+    "categoria": "reservas",
+    "frontera": false,
+    "tema": "Cambio de fechas"
+  },
+  "MAIL-035": {
+    "categoria": "facturacion",
+    "frontera": false,
+    "tema": "Cobro duplicado"
+  },
+  "MAIL-036": {
+    "categoria": "incidencias",
+    "frontera": false,
+    "tema": "Habitación sucia y sin calefacción, en destino"
+  },
+  "MAIL-037": {
+    "categoria": "incidencias",
+    "frontera": true,
+    "tema": "El hotel les pide pagar otra vez, en recepción"
+  },
+  "MAIL-038": {
+    "categoria": "tecnico",
+    "frontera": false,
+    "tema": "Alta de usuaria con permisos"
+  },
+  "MAIL-039": {
+    "categoria": "incidencias",
+    "frontera": false,
+    "tema": "Excursión cancelada sin aviso"
+  },
+  "MAIL-040": {
+    "categoria": "incidencias",
+    "frontera": false,
+    "tema": "En recepción y el hotel no tiene la reserva"
+  },
+  "MAIL-041": {
+    "categoria": "reservas",
+    "frontera": true,
+    "tema": "El hotel no tiene la reserva y llegan mañana"
+  },
+  "MAIL-042": {
+    "categoria": "tecnico",
+    "frontera": false,
+    "tema": "No puede entrar al portal"
+  },
+  "MAIL-043": {
+    "categoria": "incidencias",
+    "frontera": true,
+    "tema": "Habitación liberada por llegar tarde"
+  },
+  "MAIL-044": {
+    "categoria": "facturacion",
+    "frontera": false,
+    "tema": "Falta la factura de enero"
+  },
+  "MAIL-045": {
+    "categoria": "reservas",
+    "frontera": false,
+    "tema": "Cambio de twin a doble"
+  },
+  "MAIL-046": {
+    "categoria": "tecnico",
+    "frontera": false,
+    "tema": "Error 500 en el endpoint de disponibilidad"
+  },
+  "MAIL-047": {
+    "categoria": "tecnico",
+    "frontera": false,
+    "tema": "Códigos de hotel desactualizados en el fichero de la API"
+  },
+  "MAIL-048": {
+    "categoria": "incidencias",
+    "frontera": false,
+    "tema": "Hotel cerrado por reformas a la llegada"
+  },
+  "MAIL-049": {
+    "categoria": "facturacion",
+    "frontera": false,
+    "tema": "Confirmar una transferencia y desbloquear la cuenta"
+  },
+  "MAIL-050": {
+    "categoria": "reservas",
+    "frontera": false,
+    "tema": "Peticiones especiales de luna de miel"
+  }
+}

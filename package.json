@@ -11,6 +11,7 @@
     "test": "vitest run --project unit",
     "test:db": "vitest run --project db",
     "demo:preparar": "tsx --conditions=react-server --env-file=.env.local scripts/preparar-demo.ts",
+    "eval": "tsx --env-file=.env.local scripts/evaluar.ts",
     "db:tipos": "supabase gen types typescript --local --schema public > src/adaptadores/supabase/database.types.ts"
   },
   "dependencies": {
