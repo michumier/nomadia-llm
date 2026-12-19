@@ -413,3 +413,25 @@ enabled = true
 # declarative_schema_path = "./database"
 # JSON string passed through to pg-delta SQL formatting.
 # format_options = "{\"keywordCase\":\"upper\",\"indent\":2,\"maxWidth\":80,\"commaStyle\":\"trailing\"}"
+
+# Lo que cambia en el proyecto de la nube. Se aplica con `supabase config push`.
+[remotes.produccion]
+project_id = "hvwhopanybetpivteqvj"
+
+[remotes.produccion.auth]
+site_url = "https://nomadia-llm.vercel.app"
+additional_redirect_urls = []
+
+# Todos los inicios de sesión salen del servidor de Vercel: comparten IP y, por tanto, límite
+[remotes.produccion.auth.rate_limit]
+sign_in_sign_ups = 300
+
+# Se mantienen los valores de Supabase, más estrictos que los de desarrollo
+[remotes.produccion.auth.email]
+enable_confirmations = true
+max_frequency = "1m0s"
+otp_length = 8
+
+[remotes.produccion.auth.mfa.totp]
+enroll_enabled = true
+verify_enabled = true
