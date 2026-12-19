@@ -33,13 +33,14 @@ flowchart LR
 
 ## El clasificador
 
-**Modelo: Nemotron 3.5 Lightning (30B), en el acceso gratuito de NVIDIA**, con Qwen4 35B de reserva. Busqué un modelo gratuito que devolviera JSON con esquema, y probé tres candidatos:
+**Modelo: Nemotron 3.5 Lightning (30B), en el acceso gratuito de NVIDIA**, con Nemotron 3.5 Super (120B) de reserva. Busqué modelos gratuitos que devolvieran JSON con esquema. Estos son los candidatos:
 
 | Modelo | Prompt | Acierto en los 50 | Qué pasó |
 |---|---|---|---|
 | **Nemotron Lightning** | **v3** | **100 % · 100 % · 100 %** | El elegido: unos 2 s por llamada (mediana) y ningún fallo técnico |
 | Nemotron Lightning | v2 | 98 % · 94 % · 92 % | 8 fallos en 150: sobre todo confundía bonos y condiciones de cancelación con facturación; 2 fueron técnicos |
-| Qwen4 35B | v1 | 98 % (una pasada) | Después dejó de responder: queda de reserva |
+| **Nemotron Super 120B** | **v3** | **100 % · 100 % · 100 %** | La reserva: también unos 2 s y sin fallos. Duda menos: manda a revisión 5 de 50, frente a unos 24 |
+| Qwen4 35B | v1 | 98 % (una pasada) | Iba a ser la reserva, pero dejó de responder |
 | Nemotron Ultra 550B | — | Sin medir | El servicio no estaba disponible |
 
 Cada porcentaje es una pasada completa. No es una comparación directa entre modelos: Qwen se midió con el primer prompt. **Cómo leer ese 100 %:** es el acierto contra las etiquetas que aprobé yo, no contra una referencia de Fusuma, y el prompt se ajustó mirando esos mismos 50 correos. Demuestra que las reglas son coherentes, no que vaya a acertar siempre con correos nuevos. Resultados en `eval/resultados/`; se repite con `npm run eval -- --runs 3 --sin-reserva`.
@@ -83,7 +84,7 @@ npm ci
 npx supabase@2.114.0 start            # crea la base con las migraciones
 cp .env.example .env.local    # claves de `npx supabase@2.114.0 status -o env`, la de NVIDIA y los dos modelos:
                               #   LLM_MODEL=nvidia/nemotron-3.5-lightning-30b-a3b
-                              #   LLM_FALLBACK_MODEL=qwen/qwen4-35b-a3b
+                              #   LLM_FALLBACK_MODEL=nvidia/nemotron-3.5-super-vl-120b-a12b
 npm run demo:preparar         # 5 usuarios y 4 categorías
 npm run dev                   # http://localhost:3000
 ```
