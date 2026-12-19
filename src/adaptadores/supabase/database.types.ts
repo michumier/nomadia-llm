@@ -249,6 +249,10 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      configurar_cola_automatica: {
+        Args: { p_secreto: string; p_url: string }
+        Returns: undefined
+      }
       crear_ticket_manual: {
         Args: {
           p_admin: string
@@ -259,6 +263,18 @@ export type Database = {
           p_tope_por_minuto: number
         }
         Returns: string
+      }
+      estado_cola: {
+        Args: never
+        Returns: {
+          clasificados: number
+          disponibles: number
+          fallidos: number
+          pendientes: number
+          procesando: number
+          reintento_programado: number
+          total: number
+        }[]
       }
       guardar_clasificacion: {
         Args: {

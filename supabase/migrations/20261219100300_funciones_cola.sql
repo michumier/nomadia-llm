@@ -170,7 +170,8 @@ begin
       reason = p_motivo, summary = p_resumen, evidence = p_evidencias,
       urgent = p_urgente, injection_attempt = p_intento_instruccion, model_run = p_model_run,
       category = p_categoria, owner_id = v_owner, status = 'nuevo',
-      needs_review = (p_confianza <> 'alta'),
+      -- La misma regla que requiereRevision() en el núcleo
+      needs_review = (p_confianza <> 'alta' or p_intento_instruccion),
       claim_id = null, claimed_at = null, last_error = null, next_attempt_at = null,
       updated_at = now()
   where id = p_ticket and claim_id = p_claim_id and classification = 'procesando';
