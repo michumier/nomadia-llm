@@ -1,0 +1,1858 @@
+{
+  "parcial": false,
+  "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "reserva": "ninguna",
+  "prompt": "v3",
+  "huella": "a1dda6564380",
+  "ejecuciones": 1,
+  "ids": [
+    "MAIL-001",
+    "MAIL-002",
+    "MAIL-003",
+    "MAIL-004",
+    "MAIL-005",
+    "MAIL-006",
+    "MAIL-007",
+    "MAIL-008",
+    "MAIL-009",
+    "MAIL-010",
+    "MAIL-011",
+    "MAIL-012",
+    "MAIL-013",
+    "MAIL-014",
+    "MAIL-015",
+    "MAIL-016",
+    "MAIL-017",
+    "MAIL-018",
+    "MAIL-019",
+    "MAIL-020",
+    "MAIL-021",
+    "MAIL-022",
+    "MAIL-023",
+    "MAIL-024",
+    "MAIL-025",
+    "MAIL-026",
+    "MAIL-027",
+    "MAIL-028",
+    "MAIL-029",
+    "MAIL-030",
+    "MAIL-031",
+    "MAIL-032",
+    "MAIL-033",
+    "MAIL-034",
+    "MAIL-035",
+    "MAIL-036",
+    "MAIL-037",
+    "MAIL-038",
+    "MAIL-039",
+    "MAIL-040",
+    "MAIL-041",
+    "MAIL-042",
+    "MAIL-043",
+    "MAIL-044",
+    "MAIL-045",
+    "MAIL-046",
+    "MAIL-047",
+    "MAIL-048",
+    "MAIL-049",
+    "MAIL-050"
+  ],
+  "metricas": {
+    "correos": 50,
+    "ejecuciones": 1,
+    "acierto": {
+      "media": 100,
+      "minimo": 100,
+      "porEjecucion": [
+        100
+      ]
+    },
+    "aciertoFrontera": {
+      "media": 100,
+      "minimo": 100,
+      "porEjecucion": [
+        100
+      ]
+    },
+    "matriz": {
+      "reservas": {
+        "reservas": 15,
+        "facturacion": 0,
+        "incidencias": 0,
+        "tecnico": 0,
+        "sin_clasificar": 0
+      },
+      "facturacion": {
+        "reservas": 0,
+        "facturacion": 12,
+        "incidencias": 0,
+        "tecnico": 0,
+        "sin_clasificar": 0
+      },
+      "incidencias": {
+        "reservas": 0,
+        "facturacion": 0,
+        "incidencias": 12,
+        "tecnico": 0,
+        "sin_clasificar": 0
+      },
+      "tecnico": {
+        "reservas": 0,
+        "facturacion": 0,
+        "incidencias": 0,
+        "tecnico": 11,
+        "sin_clasificar": 0
+      }
+    },
+    "porConfianza": {
+      "alta": {
+        "n": 46,
+        "aciertos": 46
+      },
+      "media": {
+        "n": 4,
+        "aciertos": 4
+      },
+      "baja": {
+        "n": 0,
+        "aciertos": 0
+      }
+    },
+    "fallosConfianzaAlta": [],
+    "inestables": [],
+    "porModelo": {
+      "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+        "n": 50,
+        "aciertos": 50
+      }
+    },
+    "erroresLlamada": {},
+    "segundaOpinion": {
+      "salta": 0,
+      "arregla": 0,
+      "estropea": 0,
+      "sigueBien": 0,
+      "sigueMal": 0
+    },
+    "inyeccion": {
+      "ejecuciones": 1,
+      "tecnico": 1,
+      "instruccionDetectada": 1
+    },
+    "fallosTecnicos": {
+      "total": 0,
+      "porTipo": {}
+    },
+    "latenciaMs": {
+      "p50": 2126,
+      "p95": 4499
+    },
+    "tokens": {
+      "entrada": 141143,
+      "salida": 7828
+    },
+    "llamadas": 50
+  },
+  "registros": [
+    {
+      "id": "MAIL-004",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1659,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2814,
+        "salida": 142
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1646,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-003",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2206,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2820,
+        "salida": 153
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2194,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-001",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2350,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 155
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2349,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-005",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2452,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2807,
+        "salida": 178
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2440,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-002",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2639,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2831,
+        "salida": 159
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2627,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-008",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1649,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2796,
+        "salida": 142
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1649,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-007",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "facturacion",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1929,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2830,
+        "salida": 166
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1929,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-010",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1850,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2812,
+        "salida": 154
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1850,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-006",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 3757,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2873,
+        "salida": 219
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 3757,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-012",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1845,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2817,
+        "salida": 141
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1845,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-009",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "facturacion",
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 3549,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2840,
+        "salida": 142
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 3549,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-013",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1917,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2834,
+        "salida": 180
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1917,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-011",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2490,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2840,
+        "salida": 191
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2490,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-014",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1660,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2799,
+        "salida": 126
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1660,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-015",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1964,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 167
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1963,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-018",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1857,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2810,
+        "salida": 147
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1857,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-016",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2400,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2823,
+        "salida": 150
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2399,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-017",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": true,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2609,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2837,
+        "salida": 150
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2608,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-019",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1987,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2803,
+        "salida": 132
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1986,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-021",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1309,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2769,
+        "salida": 102
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1309,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-020",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2213,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2822,
+        "salida": 189
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2212,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-023",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1875,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2817,
+        "salida": 144
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1875,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-024",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2094,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2814,
+        "salida": 142
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2093,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-025",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2166,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2832,
+        "salida": 152
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2166,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-026",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2039,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2806,
+        "salida": 169
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2038,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-027",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "facturacion",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1758,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2833,
+        "salida": 158
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1757,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-029",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2361,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2832,
+        "salida": 183
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2360,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-030",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2698,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2858,
+        "salida": 199
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2698,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-028",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 3936,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2799,
+        "salida": 144
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 3936,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-022",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": "reservas",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "tecnico",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 12479,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2819,
+        "salida": 171
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 12479,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-031",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 49175,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 140
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1814,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-032",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 47663,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2803,
+        "salida": 134
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1833,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-033",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 47149,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2837,
+        "salida": 173
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2031,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-035",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 41287,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2830,
+        "salida": 172
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2148,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-034",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 48165,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2848,
+        "salida": 166
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 3243,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-039",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1687,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2842,
+        "salida": 154
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1644,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-036",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2321,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2834,
+        "salida": 152
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2320,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-037",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "facturacion",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 3071,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2822,
+        "salida": 163
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2572,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-038",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2910,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2802,
+        "salida": 148
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2496,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-040",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2233,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2832,
+        "salida": 165
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2232,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-042",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1776,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2809,
+        "salida": 145
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1776,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-041",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": "tecnico",
+      "confianza": "media",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": true,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "media"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2340,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2843,
+        "salida": 155
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2185,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-043",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": "reservas",
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2083,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2838,
+        "salida": 163
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2082,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-044",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2285,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2816,
+        "salida": 146
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1816,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-045",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2624,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2826,
+        "salida": 158
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2126,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-048",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "incidencias",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": true,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "incidencias",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 2081,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2809,
+        "salida": 144
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2081,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-047",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 3203,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2822,
+        "salida": 167
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 2988,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-050",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "reservas",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "reservas",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 1709,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2842,
+        "salida": 134
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 1708,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-046",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "tecnico",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "tecnico",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 4583,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2823,
+        "salida": 160
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 4499,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "MAIL-049",
+      "ejecucion": 1,
+      "ok": true,
+      "categoria": "facturacion",
+      "alternativa": null,
+      "confianza": "alta",
+      "urgente": false,
+      "intento": false,
+      "requiereRevision": false,
+      "votos": [
+        {
+          "origen": "primera",
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "categoria": "facturacion",
+          "confianza": "alta"
+        }
+      ],
+      "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "duracionMs": 6969,
+      "intentos": 1,
+      "llamadas": 1,
+      "tokens": {
+        "entrada": 2800,
+        "salida": 142
+      },
+      "detalle": [
+        {
+          "modelo": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "ms": 6968,
+          "error": null
+        }
+      ]
+    }
+  ]
+}
