@@ -1250,6 +1250,13 @@ label.btn.desactivado {
   gap: 34px;
   align-items: start;
 }
+/* En móvil la tabla se desplaza dentro de su hueco y no ensancha la página */
+.portada-columnas > * {
+  min-width: 0;
+}
+.matriz-scroll {
+  overflow-x: auto;
+}
 .matriz,
 .lista-tickets {
   width: 100%;

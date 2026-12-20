@@ -60,37 +60,39 @@ export default async function PortadaAdmin() {
       <div className="portada-columnas">
         <section aria-labelledby="matriz-titulo">
           <h2 id="matriz-titulo" className="sec-titulo">Quién lleva qué</h2>
-          <table className="matriz">
-            <caption className="solo-lectores">Tickets abiertos y cerrados por responsable y estado</caption>
-            <thead>
-              <tr>
-                <th scope="col">Responsable</th>
-                {ESTADOS.map((e) => (
-                  <th key={e} scope="col">{NOMBRE_ESTADO[e]}</th>
-                ))}
-                <th scope="col">Total</th>
-              </tr>
-            </thead>
-            <tbody>
-              {resumen.porResponsable.map((r) => (
-                <tr key={r.responsable.id}>
-                  <th scope="row">
-                    <Link href={`/admin/tickets?responsable=${r.responsable.id}`}>{r.responsable.nombre}</Link>
-                    <span className="barra-fila" aria-hidden="true">
-                      <span style={{ width: `${(r.total / maximo) * 100}%` }} />
-                    </span>
-                  </th>
+          <div className="matriz-scroll" role="region" aria-labelledby="matriz-titulo" tabIndex={0}>
+            <table className="matriz">
+              <caption className="solo-lectores">Tickets abiertos y cerrados por responsable y estado</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Responsable</th>
                   {ESTADOS.map((e) => (
-                    <td key={e}>{r.porEstado[e]}</td>
+                    <th key={e} scope="col">{NOMBRE_ESTADO[e]}</th>
                   ))}
-                  <td><strong>{r.total}</strong></td>
+                  <th scope="col">Total</th>
                 </tr>
-              ))}
-              {resumen.porResponsable.length === 0 ? (
-                <tr><td colSpan={ESTADOS.length + 2}>No hay responsables.</td></tr>
-              ) : null}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {resumen.porResponsable.map((r) => (
+                  <tr key={r.responsable.id}>
+                    <th scope="row">
+                      <Link href={`/admin/tickets?responsable=${r.responsable.id}`}>{r.responsable.nombre}</Link>
+                      <span className="barra-fila" aria-hidden="true">
+                        <span style={{ width: `${(r.total / maximo) * 100}%` }} />
+                      </span>
+                    </th>
+                    {ESTADOS.map((e) => (
+                      <td key={e}>{r.porEstado[e]}</td>
+                    ))}
+                    <td><strong>{r.total}</strong></td>
+                  </tr>
+                ))}
+                {resumen.porResponsable.length === 0 ? (
+                  <tr><td colSpan={ESTADOS.length + 2}>No hay responsables.</td></tr>
+                ) : null}
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <section aria-labelledby="pendiente-titulo" className="pendiente-tarjeta">

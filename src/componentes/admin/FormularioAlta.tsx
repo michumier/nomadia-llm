@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState } from "react";
 import { crearAlta, type EstadoAlta } from "@/app/(app)/admin/nuevo/acciones";
 
@@ -38,6 +39,7 @@ export function FormularioAlta() {
         </button>
         <p className="estado-alta" role={estado.ok ? "status" : "alert"} aria-live="polite">
           {estado.mensaje}
+          {estado.ticket ? <> <Link href={`/tickets/${estado.ticket}`}>Ver el ticket</Link></> : null}
         </p>
       </div>
     </form>

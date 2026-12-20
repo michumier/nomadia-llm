@@ -11,7 +11,7 @@ type ValoresAlta = { nombre: string; email: string; asunto: string; cuerpo: stri
 
 // `valores` devuelve lo escrito cuando algo falla: React vacía el formulario tras cada acción y no se debe perder el texto.
 // `envio` cambia en cada respuesta para que el formulario se vuelva a pintar con esos valores.
-export type EstadoAlta = { ok: boolean; mensaje?: string; errores?: ErroresAlta; valores?: ValoresAlta; envio?: number };
+export type EstadoAlta = { ok: boolean; mensaje?: string; errores?: ErroresAlta; valores?: ValoresAlta; envio?: number; ticket?: string };
 
 export async function crearAlta(anterior: EstadoAlta, datos: FormData): Promise<EstadoAlta> {
   // Cada acción comprueba sesión y rol por su cuenta
@@ -38,7 +38,7 @@ export async function crearAlta(anterior: EstadoAlta, datos: FormData): Promise<
         console.error("Clasificación del alta manual:", error instanceof Error ? error.message : "error desconocido");
       }
     });
-    return { ok: true, mensaje: "Ticket creado. Se está clasificando: en unos segundos tendrá categoría y responsable.", envio };
+    return { ok: true, mensaje: "Ticket creado. Se está clasificando: en unos segundos tendrá categoría y responsable.", envio, ticket: resultado.id };
   } catch (error) {
     console.error("Alta manual:", error instanceof Error ? error.message : "error desconocido");
     return { ok: false, mensaje: "No se ha podido crear el ticket. No se ha guardado nada; prueba otra vez.", valores, envio };
