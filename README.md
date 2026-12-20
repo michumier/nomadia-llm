@@ -57,7 +57,7 @@ Las decisiones de arquitectura (permisos en la base, cola, reintentos, segunda o
 | Qwen4 35B | v1 | 98 % (una pasada) | Iba a ser la reserva, pero dejó de responder |
 | Nemotron Ultra 550B | — | Sin medir | El servicio no estaba disponible |
 
-Cada porcentaje es una pasada completa (Qwen se midió con el primer prompt). **Ojo con ese 100 %:** es contra las etiquetas que aprobé yo, y el prompt se ajustó mirando esos mismos 50 correos. Dice que las reglas son coherentes, no que acierte siempre: en la importación de la web publicada acertó 49 de 50 (MAIL-002, que reclama un cargo por cancelación, fue a Reservas con confianza media y no a Facturación). Resultados en `eval/resultados/`; se repite con `npm run eval -- --runs 3 --sin-reserva`.
+Cada porcentaje es una pasada completa (Qwen se midió con el primer prompt). **Ojo con ese 100 %:** es contra las etiquetas que aprobé yo, y el prompt se ajustó mirando esos mismos 50 correos. Dice que las reglas son coherentes, no que acierte siempre: en la primera importación de la web publicada acertó 49 de 50 (MAIL-002, que reclama un cargo por cancelación, fue a Reservas con confianza media y no a Facturación). Al reiniciar la demo acertó los 50: el resultado puede cambiar entre importaciones. Resultados en `eval/resultados/`; se repite con `npm run eval -- --runs 3 --sin-reserva`.
 
 **Prompt** (`src/nucleo/dominio/prompt.ts`): qué entra en cada equipo, la regla de «quién actúa primero» con sus casos frontera y seis ejemplos inventados. La primera versión acertaba 49 de 50 con reglas calcadas de los correos de prueba; la reescribí con reglas generales. No contiene ningún correo del conjunto, y la aplicación nunca lee las etiquetas.
 
