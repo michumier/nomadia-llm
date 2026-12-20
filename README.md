@@ -14,6 +14,8 @@ Los correos de soporte entran en crudo, un LLM decide qué equipo debe actuar pr
 
 Son contraseñas públicas, solo para esta demo. El login tiene botones que las rellenan.
 
+**Para verlo en directo:** entra como Administración y pulsa «Reiniciar demo», al final de la portada. Borra los 50 tickets, los vuelve a importar y el modelo los clasifica delante de ti en algo más de un minuto.
+
 ## Cómo funciona
 
 ```mermaid
@@ -31,6 +33,18 @@ flowchart LR
 - **Cola:** se procesa en lotes de 5 que se pueden pausar, cerrar y reanudar. Las reservas en la base evitan que dos pestañas clasifiquen el mismo correo.
 - **Código:** `src/nucleo` (reglas, sin dependencias de Supabase ni del proveedor), `src/adaptadores` (Supabase, NVIDIA, web) y `src/montaje.ts`, que los une. Cambiar de proveedor de LLM es cambiar un adaptador.
 
+## Decisiones ante ambigüedades
+
+| Duda del enunciado | Qué hago | Por qué |
+|---|---|---|
+| El correo implica a **dos equipos** | Va al que desbloquea antes al cliente; el otro queda como segunda opción | En MAIL-006 falla el portal, pero lo urgente es cancelar a mano: Reservas |
+| El hotel no tiene la reserva y **aún no han viajado** (MAIL-041) | Reservas | Incidencias empieza cuando el servicio ya debía prestarse |
+| El admin **corrige la categoría** | Cambia el responsable y el ticket vuelve a «Nuevo» | El nuevo responsable aún no lo ha visto. La propuesta del modelo se conserva |
+| ¿El admin **mueve estados**? | Sí, y queda en el historial con su nombre | El enunciado no lo aclara, y el admin necesita poder intervenir |
+| El modelo **no está seguro** | Propone siempre una categoría; si la confianza es baja, va además a revisión | «Sin clasificar» queda solo para fallos técnicos |
+
+Las decisiones de arquitectura (permisos en la base, cola, reintentos, segunda opinión…) están en [docs/DECISIONES.md](docs/DECISIONES.md), con lo que descarté en cada una.
+
 ## El clasificador
 
 **Modelo: Nemotron 3.5 Lightning (30B), en el acceso gratuito de NVIDIA**, con Nemotron 3.5 Super (120B) de reserva. Busqué modelos gratuitos que devolvieran JSON con esquema. Estos son los candidatos:
@@ -43,55 +57,26 @@ flowchart LR
 | Qwen4 35B | v1 | 98 % (una pasada) | Iba a ser la reserva, pero dejó de responder |
 | Nemotron Ultra 550B | — | Sin medir | El servicio no estaba disponible |
 
-Cada porcentaje es una pasada completa. No es una comparación directa entre modelos: Qwen se midió con el primer prompt. **Cómo leer ese 100 %:** es el acierto contra las etiquetas que aprobé yo, no contra una referencia de Fusuma, y el prompt se ajustó mirando esos mismos 50 correos. Demuestra que las reglas son coherentes, no que vaya a acertar siempre. De hecho, en la importación de la web publicada acertó 49 de 50: MAIL-002, que reclama un cargo por cancelación, fue a Reservas con confianza media y no a Facturación. Resultados en `eval/resultados/`; se repite con `npm run eval -- --runs 3 --sin-reserva`.
+Cada porcentaje es una pasada completa (Qwen se midió con el primer prompt). **Ojo con ese 100 %:** es contra las etiquetas que aprobé yo, y el prompt se ajustó mirando esos mismos 50 correos. Dice que las reglas son coherentes, no que acierte siempre: en la importación de la web publicada acertó 49 de 50 (MAIL-002, que reclama un cargo por cancelación, fue a Reservas con confianza media y no a Facturación). Resultados en `eval/resultados/`; se repite con `npm run eval -- --runs 3 --sin-reserva`.
 
-**Prompt** (`src/nucleo/dominio/prompt.ts`). Define qué entra y qué no en cada equipo, la regla de «quién actúa primero» con sus casos frontera, y seis ejemplos inventados. La primera versión acertaba 49 de 50, pero tenía reglas calcadas de los correos de prueba; se reescribió con reglas generales. No contiene ningún correo del conjunto, y la aplicación nunca lee las etiquetas.
+**Prompt** (`src/nucleo/dominio/prompt.ts`): qué entra en cada equipo, la regla de «quién actúa primero» con sus casos frontera y seis ejemplos inventados. La primera versión acertaba 49 de 50 con reglas calcadas de los correos de prueba; la reescribí con reglas generales. No contiene ningún correo del conjunto, y la aplicación nunca lee las etiquetas.
 
-**Esquema** (`clasificacion.ts`). Evidencias → motivo → categoría → alternativa → confianza → urgente → resumen → intento de dar órdenes. El orden es intencionado: el modelo justifica antes de decidir. Las evidencias que no aparecen literalmente en el correo se descartan; las que están en el cuerpo se subrayan en la carta.
+**Esquema** (`clasificacion.ts`): evidencias → motivo → categoría → alternativa → confianza → urgente → resumen → intento de dar órdenes. El modelo justifica antes de decidir. Las evidencias que no están literalmente en el correo se descartan; las del cuerpo se subrayan en la carta.
 
-**Confianza.** El modelo siempre propone categoría.
-
-- **Alta:** al tablero.
-- **Media:** al tablero, con la confianza y la segunda opción a la vista. No va a revisión: con el modelo principal era la mitad de los correos, y una cola así nadie la mira. A cambio, un error con confianza media no avisa; el admin puede corregirlo desde la carta.
-- **Baja:** dos opiniones más, decide la mayoría y va a revisión. Con los 50 correos no ha llegado a saltar; está probada con respuestas simuladas.
-
-**Si falla** (caída, tiempo agotado o respuesta que no cumple el esquema), prueba otra vez y con el modelo de reserva. Si no hay manera, el ticket queda «Sin clasificar» y se reintenta solo durante 24 h, o cuando el admin quiera.
-
-**Correos que dan órdenes al modelo** (MAIL-017). El correo va escapado y marcado como dato, y el modelo no tiene herramientas: solo devuelve una clasificación. Si detecta un intento, el ticket va siempre a revisión.
-
-## Decisiones ante ambigüedades
-
-- **Dos equipos implicados:** va al que desbloquea antes al cliente; el otro se guarda como alternativa. En MAIL-006 falla el portal, pero lo urgente es cancelar a mano: Reservas.
-- **MAIL-041:** hay un problema con el hotel, pero aún no han viajado. Lo trato como Reservas; Incidencias empieza cuando el servicio ya debía prestarse.
-- **Corregir la categoría** cambia el responsable y devuelve el ticket a «Nuevo», porque el nuevo responsable no lo ha visto. La propuesta del modelo se conserva.
-- **El admin también puede mover estados;** queda en el historial con su nombre.
-- **«Sin clasificar»** es solo para fallos técnicos, no para dudas.
-
-Más detalle en [docs/DECISIONES.md](docs/DECISIONES.md).
+| Caso | Qué pasa |
+|---|---|
+| Confianza **alta** | Al tablero del responsable |
+| Confianza **media** | Al tablero, con la confianza y la segunda opción a la vista. No va a revisión: con el modelo principal era la mitad de los correos y una cola así nadie la mira. A cambio, un error con confianza media no avisa; el admin puede corregirlo desde la carta |
+| Confianza **baja** | Dos opiniones más, decide la mayoría y va a revisión. Con los 50 no ha llegado a saltar; está probado con respuestas simuladas |
+| **Fallo técnico** (caída, tiempo agotado, respuesta que no cumple el esquema) | Otro intento y el modelo de reserva. Si no hay manera, «Sin clasificar», con reintento automático durante 24 h o cuando el admin quiera |
+| El correo **da órdenes al modelo** (MAIL-017) | Va escapado y marcado como dato, y el modelo no tiene herramientas: solo clasifica. Si detecta el intento, el ticket va siempre a revisión |
 
 ## Seguridad
 
 - **Permisos en la base:** con RLS cada responsable solo lee sus tickets, y nadie puede escribir directamente en las tablas. Los cambios pasan por dos funciones que comprueban quién eres. Hay tests con sesiones reales.
 - **Secretos solo en el servidor.** Registro público cerrado, y topes de tamaño, de altas y de llamadas al LLM por minuto.
+- **La web:** las rutas de la API piden sesión de admin y que la petición venga de esta misma web; el correo se pinta siempre como texto, nunca como HTML; y la web no se puede meter en un marco de otra página.
 - **Riesgo asumido:** quien use una cuenta de demostración puede cambiar su contraseña. `npm run demo:preparar` las restaura.
-
-## Arrancar en local
-
-Necesitas Node 22 o superior, Docker y una clave de [NVIDIA](https://build.nvidia.com).
-
-```bash
-npm ci
-npx supabase@2.114.0 start            # crea la base con las migraciones
-cp .env.example .env.local    # claves de `npx supabase@2.114.0 status -o env`, la de NVIDIA y los dos modelos:
-                              #   LLM_MODEL=nvidia/nemotron-3.5-lightning-30b-a3b
-                              #   LLM_FALLBACK_MODEL=nvidia/nemotron-3.5-super-vl-120b-a12b
-npm run demo:preparar         # 5 usuarios y 4 categorías
-npm run dev                   # http://localhost:3000
-```
-
-Después, importa desde el panel del admin o con `npm run importar -- otro-archivo.json`. Tests: `npm test` y `npm run test:db` (este vacía la base local).
-
-El reintento automático necesita la web desplegada, el mismo `COLA_SECRET` en la web y en la base, y `npm run cola:configurar`. En local, usa «Reintentar».
 
 ## Cómo he usado la IA
 
@@ -115,3 +100,21 @@ Lo he desarrollado con Claude Code. La IA ha escrito el código, los tests y el 
 2. Usar las correcciones del admin como medida continua del acierto, y con ellas decidir qué tickets de confianza media conviene revisar.
 3. Un proveedor de pago: el acceso gratuito de NVIDIA es para pruebas, y durante el desarrollo dos de los cuatro modelos candidatos no respondían o dejaron de hacerlo.
 4. Tiempo real en los tableros y paginación.
+
+## Arrancar en local
+
+Necesitas Node 22 o superior, Docker y una clave de [NVIDIA](https://build.nvidia.com).
+
+```bash
+npm ci
+npx supabase@2.114.0 start            # crea la base con las migraciones
+cp .env.example .env.local    # claves de `npx supabase@2.114.0 status -o env`, la de NVIDIA y los dos modelos:
+                              #   LLM_MODEL=nvidia/nemotron-3.5-lightning-30b-a3b
+                              #   LLM_FALLBACK_MODEL=nvidia/nemotron-3.5-super-vl-120b-a12b
+npm run demo:preparar         # 5 usuarios y 4 categorías
+npm run dev                   # http://localhost:3000
+```
+
+Después, importa desde el panel del admin o con `npm run importar -- otro-archivo.json`. Tests: `npm test` y `npm run test:db` (este vacía la base local).
+
+El reintento automático necesita la web desplegada, el mismo `COLA_SECRET` en la web y en la base, y `npm run cola:configurar`. En local, usa «Reintentar».
