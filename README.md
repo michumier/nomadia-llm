@@ -14,7 +14,7 @@ Los correos de soporte entran en crudo, un LLM decide qué equipo debe actuar pr
 
 Son contraseñas públicas, solo para esta demo. El login tiene botones que las rellenan.
 
-**Para verlo en directo:** entra como Administración y pulsa «Reiniciar demo», al final de la portada. Borra los 50 tickets, los vuelve a importar y el modelo los clasifica delante de ti en algo más de un minuto.
+**Para verlo en directo:** entra como Administración y pulsa «Reiniciar demo», al final de la portada. Borra los tickets importados (los 50 del archivo de ejemplo y los de cualquier JSON que se haya subido; las altas manuales se quedan), vuelve a importar los 50 y el modelo los clasifica delante de ti en algo más de un minuto.
 
 ## Cómo funciona
 
@@ -75,7 +75,7 @@ Cada porcentaje es una pasada completa (Qwen se midió con el primer prompt). **
 
 - **Permisos en la base:** con RLS cada responsable solo lee sus tickets, y nadie puede escribir directamente en las tablas. Los cambios pasan por dos funciones que comprueban quién eres. Hay tests con sesiones reales.
 - **Secretos solo en el servidor.** Registro público cerrado, y topes de tamaño, de altas y de llamadas al LLM por minuto.
-- **La web:** las rutas de la API piden sesión de admin y que la petición venga de esta misma web; el correo se pinta siempre como texto, nunca como HTML; y la web no se puede meter en un marco de otra página.
+- **La web:** las rutas de la API del admin piden su sesión y que la petición venga de esta misma web (la de la cola, que llama la base de datos cada 5 minutos, va con un secreto propio); el correo se pinta siempre como texto, nunca como HTML; y la web no se puede meter en un marco de otra página.
 - **Riesgo asumido:** quien use una cuenta de demostración puede cambiar su contraseña. `npm run demo:preparar` las restaura.
 
 ## Cómo he usado la IA
