@@ -195,6 +195,14 @@ describe("guardar_clasificacion y marcar_fallido", () => {
     });
   });
 
+  it("un correo que intenta dar órdenes va a revisión aunque la confianza sea alta", async () => {
+    await importar(svc, [correo(1)]);
+    const [reserva] = await reservar(1);
+    const id = await idDeTicket("TEST-001");
+    await svc.rpc("guardar_clasificacion", { ...resultado(id, reserva?.claim_id ?? "", "tecnico"), p_intento_instruccion: true });
+    expect(await fila("TEST-001")).toMatchObject({ classification: "clasificado", needs_review: true });
+  });
+
   it("una respuesta con un claim_id viejo se ignora", async () => {
     await importar(svc, [correo(1)]);
     const [primera] = await reservar(1);
