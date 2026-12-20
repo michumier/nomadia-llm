@@ -17,7 +17,7 @@ function buen(id: string, ejecucion: number, categoria: Registro extends infer R
     confianza,
     urgente: false,
     intento: id === "MAIL-017",
-    requiereRevision: confianza !== "alta",
+    requiereRevision: confianza === "baja",
     votos: (votos.length ? votos : [categoria]).map((c) => ({ origen: "primera", modelo: "m", categoria: c as typeof categoria, confianza })),
     modelo: "m",
     duracionMs: 1000,

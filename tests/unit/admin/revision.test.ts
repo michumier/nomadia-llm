@@ -31,8 +31,9 @@ describe("por qué un ticket está en la cola de revisión", () => {
     expect(m[0]).not.toContain("Confianza");
   });
 
-  it("con confianza media y orden en el correo salen los dos motivos", () => {
-    expect(motivosDeRevision({ confianza: "media", intentoInstruccion: true, alternativa: null, categoria: "tecnico" })).toHaveLength(2);
+  it("con confianza baja y orden en el correo salen los dos motivos; con media, solo la orden", () => {
+    expect(motivosDeRevision({ confianza: "baja", intentoInstruccion: true, alternativa: null, categoria: "tecnico" })).toHaveLength(2);
+    expect(motivosDeRevision({ confianza: "media", intentoInstruccion: true, alternativa: null, categoria: "tecnico" })).toHaveLength(1);
   });
 });
 

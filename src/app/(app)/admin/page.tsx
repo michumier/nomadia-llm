@@ -99,7 +99,7 @@ export default async function PortadaAdmin() {
             <Link className="enlace-grande" href="/admin/revision">
               <strong>{pendientes.revision}</strong> en revisión
             </Link>
-            <span>Confianza media o baja, o un correo que intenta dar órdenes al modelo.</span>
+            <span>Confianza baja, o un correo que intenta dar órdenes al modelo.</span>
           </p>
           <p>
             <Link className="enlace-grande" href="/admin/revision#sin-clasificar">

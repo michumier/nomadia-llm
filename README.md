@@ -23,7 +23,7 @@ flowchart LR
   C -- válida --> D[Responsable según la tabla categories]
   D --> E[Tablero, en «Nuevo»]
   C -- confianza baja --> F[Segunda opinión: mayoría de 3] --> D
-  D -- confianza media o baja --> G[Además, revisión del admin]
+  D -- confianza baja --> G[Además, revisión del admin]
   C -- fallo técnico --> H[«Sin clasificar»] -- reintento automático --> B
 ```
 
@@ -39,7 +39,7 @@ flowchart LR
 |---|---|---|---|
 | **Nemotron Lightning** | **v3** | **100 % · 100 % · 100 %** | El elegido: unos 2 s por llamada (mediana) y ningún fallo técnico |
 | Nemotron Lightning | v2 | 98 % · 94 % · 92 % | 8 fallos en 150: sobre todo confundía bonos y condiciones de cancelación con facturación; 2 fueron técnicos |
-| **Nemotron Super 120B** | **v3** | **100 % · 100 % · 100 %** | La reserva: también unos 2 s y sin fallos. Duda menos: manda a revisión 5 de 50, frente a unos 24 |
+| **Nemotron Super 120B** | **v3** | **100 % · 100 % · 100 %** | La reserva: también unos 2 s y sin fallos. Duda menos: confianza media en unos 5 de 50, frente a unos 24 |
 | Qwen4 35B | v1 | 98 % (una pasada) | Iba a ser la reserva, pero dejó de responder |
 | Nemotron Ultra 550B | — | Sin medir | El servicio no estaba disponible |
 
@@ -52,7 +52,7 @@ Cada porcentaje es una pasada completa. No es una comparación directa entre mod
 **Confianza.** El modelo siempre propone categoría.
 
 - **Alta:** al tablero.
-- **Media:** al tablero y, además, a la revisión del admin. Es más o menos la mitad de los correos: prefiero que sobre revisión a que falte.
+- **Media:** al tablero, con la confianza y la segunda opción a la vista. No va a revisión: con el modelo principal era la mitad de los correos, y una cola así nadie la mira. A cambio, un error con confianza media no avisa; el admin puede corregirlo desde la carta.
 - **Baja:** dos opiniones más, decide la mayoría y va a revisión. Con los 50 correos no ha llegado a saltar; está probada con respuestas simuladas.
 
 **Si falla** (caída, tiempo agotado o respuesta que no cumple el esquema), prueba otra vez y con el modelo de reserva. Si no hay manera, el ticket queda «Sin clasificar» y se reintenta solo durante 24 h, o cuando el admin quiera.

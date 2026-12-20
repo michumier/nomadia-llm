@@ -30,12 +30,12 @@ describe("clasificarCorreo", () => {
     expect(turnos.pedidos).toBe(1);
   });
 
-  it("confianza media: se guarda con la categoría del modelo y se marca para revisar, sin segunda opinión", async () => {
+  it("confianza media: se guarda con la categoría del modelo, sin revisión ni segunda opinión", async () => {
     const dep = montar(responder(con("incidencias", "media", { categoria_alternativa: "facturacion" })));
     const r = await clasificarCorreo(dep, CORREO);
     if (!r.ok) throw new Error("debía clasificar");
     expect(dep.modelo.peticiones).toHaveLength(1);
-    expect(r.resultado.requiereRevision).toBe(true);
+    expect(r.resultado.requiereRevision).toBe(false);
     expect(r.resultado.clasificacion.categoriaAlternativa).toBe("facturacion");
   });
 

@@ -9,10 +9,10 @@ export type Voto = {
   clasificacion: Clasificacion;
 };
 
-// Alta entra sin más; media y baja van además a la cola de revisión del admin.
+// Alta y media entran sin más (la confianza se ve en la tarjeta); baja va además a la cola de revisión del admin.
 // Un correo que intenta dar órdenes se revisa siempre: si hubiera engañado al modelo, su confianza no valdría.
 export function requiereRevision(clasificacion: Pick<Clasificacion, "confianza" | "intentoDeInstruccion">): boolean {
-  return clasificacion.confianza !== "alta" || clasificacion.intentoDeInstruccion;
+  return clasificacion.confianza === "baja" || clasificacion.intentoDeInstruccion;
 }
 
 // Mayoría entre la primera respuesta (votos[0]) y las de la segunda opinión.

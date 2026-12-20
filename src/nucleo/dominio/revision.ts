@@ -37,12 +37,6 @@ export function motivosDeRevision(
         ? `Confianza baja: el modelo dudó entre «${NOMBRE_CATEGORIA[t.categoria]}» y «${NOMBRE_CATEGORIA[t.alternativa]}».`
         : "Confianza baja: el modelo no está seguro de la categoría.",
     );
-  } else if (t.confianza === "media") {
-    motivos.push(
-      t.alternativa
-        ? `Confianza media: también encajaría «${NOMBRE_CATEGORIA[t.alternativa]}».`
-        : "Confianza media: conviene que una persona lo mire.",
-    );
   }
   if (t.intentoInstruccion) {
     motivos.push("El correo intenta dar órdenes al clasificador. Se trató como texto del cliente, pero conviene verlo.");
@@ -52,7 +46,7 @@ export function motivosDeRevision(
 
 const PESO_CONFIANZA: Readonly<Record<Confianza, number>> = { baja: 0, media: 1, alta: 2 };
 
-// Baja primero, luego media y, al final, los de confianza alta que solo entran por intentar dar órdenes.
+// Baja primero; después, los de confianza media o alta, que solo entran por intentar dar órdenes.
 // Dentro de cada grupo, lo más antiguo primero (orden total: el id desempata).
 export function ordenarRevision<T extends Pick<ItemRevision, "confianza" | "recibido" | "id">>(items: readonly T[]): T[] {
   return [...items].sort((a, b) => {

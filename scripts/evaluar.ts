@@ -244,7 +244,7 @@ function imprimir(m: Metricas, modelo: string, reserva: string, parcial: boolean
     console.log(`  AVISO: más del 5 % no lo respondió ${modelo}. Este acierto no es solo suyo.`);
   }
   console.log(`Errores de llamada: ${JSON.stringify(m.erroresLlamada)}`);
-  console.log(`Fallos con confianza ALTA (nadie los revisaría): ${m.fallosConfianzaAlta.length}`);
+  console.log(`Fallos con confianza ALTA: ${m.fallosConfianzaAlta.length}`);
   for (const f of m.fallosConfianzaAlta) console.log(`  ${f.id} (ejecución ${f.ejecucion}): esperada ${f.esperada}, dio ${f.obtenida}`);
   console.log(`Correos inestables entre ejecuciones: ${m.inestables.length}`);
   for (const i of m.inestables) console.log(`  ${i.id}: ${JSON.stringify(i.categorias)}`);

@@ -32,7 +32,7 @@ describe("mover_ticket y revisar_categoria", () => {
 
   beforeEach(async () => {
     await vaciar();
-    ticketIrene = await crearClasificado(servicio(), 1, "incidencias", "media");
+    ticketIrene = await crearClasificado(servicio(), 1, "incidencias", "baja");
     admin = await entrarComo("admin@nomadia.example");
     irene = await entrarComo("irene@nomadia.example");
     lucia = await entrarComo("lucia@nomadia.example");

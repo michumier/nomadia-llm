@@ -191,7 +191,7 @@ describe("guardar_clasificacion y marcar_fallido", () => {
     expect(data).toBe(true);
     const [dueño] = await sql<{ owner_id: string }>("select owner_id from public.categories where slug = 'facturacion'");
     expect(await fila("TEST-001")).toMatchObject({
-      classification: "clasificado", category: "facturacion", owner_id: dueño?.owner_id, needs_review: true,
+      classification: "clasificado", category: "facturacion", owner_id: dueño?.owner_id, needs_review: false,
     });
   });
 

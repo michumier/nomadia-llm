@@ -33,12 +33,12 @@ async function crearFallido(n: number): Promise<string> {
 }
 
 describe("consultas del admin", () => {
-  it("la cola de revisión trae solo los tickets con «Revisar», la baja primero", async () => {
+  it("la cola de revisión trae solo la confianza baja, no la media ni la alta", async () => {
     await crearClasificado(svc, 1, "reservas", "alta");
     await crearClasificado(svc, 2, "tecnico", "media");
     await crearClasificado(svc, 3, "facturacion", "baja");
     const cola = await listarRevision(admin);
-    expect(cola.map((t) => t.confianza)).toEqual(["baja", "media"]);
+    expect(cola.map((t) => t.confianza)).toEqual(["baja"]);
     expect(cola[0]?.responsable).toBeTruthy();
   });
 

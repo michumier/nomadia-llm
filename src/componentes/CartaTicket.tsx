@@ -81,8 +81,8 @@ export function CartaTicket({ carta, equipos }: { readonly carta: Carta; readonl
             ) : null}
             {carta.revisar && !equipos ? (
               <p className="alt">
-                {carta.confianza !== "alta"
-                  ? "Confianza no alta: administración revisará la categoría."
+                {carta.confianza === "baja"
+                  ? "Confianza baja: administración revisará la categoría."
                   : "Administración revisará este ticket."}
               </p>
             ) : null}

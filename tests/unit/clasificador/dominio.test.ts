@@ -93,11 +93,11 @@ describe("normalizar la respuesta", () => {
 });
 
 describe("requiere revisión", () => {
-  it("solo la confianza alta entra sin pasar por la cola", () => {
+  it("solo la confianza baja y los intentos de dar órdenes pasan por la cola", () => {
     expect(requiereRevision({ confianza: "alta", intentoDeInstruccion: false })).toBe(false);
     // Un correo que intenta dar órdenes se revisa aunque el modelo esté seguro
     expect(requiereRevision({ confianza: "alta", intentoDeInstruccion: true })).toBe(true);
-    expect(requiereRevision({ confianza: "media", intentoDeInstruccion: false })).toBe(true);
+    expect(requiereRevision({ confianza: "media", intentoDeInstruccion: false })).toBe(false);
     expect(requiereRevision({ confianza: "baja", intentoDeInstruccion: false })).toBe(true);
   });
 });
