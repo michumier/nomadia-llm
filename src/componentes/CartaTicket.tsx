@@ -7,6 +7,7 @@ import { fechaHora } from "@/nucleo/dominio/fechas";
 import { describirEvento } from "@/nucleo/dominio/historial";
 import { motivosDeRevision, type Equipo } from "@/nucleo/dominio/revision";
 import { BotonReintentar, RevisarCategoria } from "./admin/AccionesRevision";
+import { EsperaClasificacion } from "./EsperaClasificacion";
 import { colorEquipo, Puntos, Sellos } from "./Piezas";
 import { SelectorEstado } from "./SelectorEstado";
 
@@ -130,7 +131,7 @@ export function CartaTicket({ carta, equipos }: { readonly carta: Carta; readonl
               {equipos ? <BotonReintentar id={carta.id} /> : null}
             </>
           ) : (
-            <p>Este correo está esperando a ser clasificado.</p>
+            <EsperaClasificacion />
           )}
         </div>
       )}
