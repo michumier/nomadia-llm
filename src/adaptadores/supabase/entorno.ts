@@ -12,5 +12,5 @@ export function urlSupabase(): string {
 }
 
 export function clavePublica(): string {
-  return leer("NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY");
+  return leer("NEXT_SUPABASE_PUBLISHABLE_KEY");
 }

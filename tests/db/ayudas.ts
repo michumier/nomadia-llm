@@ -38,7 +38,7 @@ export function anonimo(): Cliente {
   comprobarQueEsLocal();
   return createClient<Database>(
     variable("NEXT_PUBLIC_SUPABASE_URL"),
-    variable("NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY"),
+    variable("NEXT_SUPABASE_PUBLISHABLE_KEY"),
     opciones,
   );
 }
