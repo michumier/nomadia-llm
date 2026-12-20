@@ -14,7 +14,7 @@ Los correos de soporte entran en crudo, un LLM decide qué equipo debe actuar pr
 
 Son contraseñas públicas, solo para esta demo. El login tiene botones que las rellenan.
 
-**Para verlo en directo:** entra como Administración y pulsa «Reiniciar demo», al final de la portada. Borra los tickets importados (los 50 del archivo de ejemplo y los de cualquier JSON que se haya subido; las altas manuales se quedan), vuelve a importar los 50 y el modelo los clasifica delante de ti en algo más de un minuto.
+**Para verlo en directo:** entra como Administración y pulsa «Reiniciar demo», al final de la portada. Borra los tickets importados (los 50 del archivo de ejemplo y los de cualquier JSON que se haya subido; las altas manuales se quedan salvo que marques la casilla para borrarlas), vuelve a importar los 50 y el modelo los clasifica delante de ti en algo más de un minuto.
 
 ## Cómo funciona
 
