@@ -23,7 +23,7 @@ flowchart LR
   C -- válida --> D[Responsable según la tabla categories]
   D --> E[Tablero, en «Nuevo»]
   C -- confianza baja --> F[Segunda opinión: mayoría de 3] --> D
-  D -- confianza baja --> G[Además, revisión del admin]
+  D -- confianza baja o intento de dar órdenes --> G[Además, revisión del admin]
   C -- fallo técnico --> H[«Sin clasificar»] -- reintento automático --> B
 ```
 
@@ -39,15 +39,15 @@ flowchart LR
 |---|---|---|---|
 | **Nemotron Lightning** | **v3** | **100 % · 100 % · 100 %** | El elegido: unos 2 s por llamada (mediana) y ningún fallo técnico |
 | Nemotron Lightning | v2 | 98 % · 94 % · 92 % | 8 fallos en 150: sobre todo confundía bonos y condiciones de cancelación con facturación; 2 fueron técnicos |
-| **Nemotron Super 120B** | **v3** | **100 % · 100 % · 100 %** | La reserva: también unos 2 s y sin fallos. Duda menos: confianza media en unos 5 de 50, frente a unos 24 |
+| **Nemotron Super 120B** | **v3** | **100 % · 100 % · 100 %** | La reserva: también unos 2 s y sin fallos. Duda menos: confianza media en 4 de 50, frente a unos 24 |
 | Qwen4 35B | v1 | 98 % (una pasada) | Iba a ser la reserva, pero dejó de responder |
 | Nemotron Ultra 550B | — | Sin medir | El servicio no estaba disponible |
 
-Cada porcentaje es una pasada completa. No es una comparación directa entre modelos: Qwen se midió con el primer prompt. **Cómo leer ese 100 %:** es el acierto contra las etiquetas que aprobé yo, no contra una referencia de Fusuma, y el prompt se ajustó mirando esos mismos 50 correos. Demuestra que las reglas son coherentes, no que vaya a acertar siempre con correos nuevos. Resultados en `eval/resultados/`; se repite con `npm run eval -- --runs 3 --sin-reserva`.
+Cada porcentaje es una pasada completa. No es una comparación directa entre modelos: Qwen se midió con el primer prompt. **Cómo leer ese 100 %:** es el acierto contra las etiquetas que aprobé yo, no contra una referencia de Fusuma, y el prompt se ajustó mirando esos mismos 50 correos. Demuestra que las reglas son coherentes, no que vaya a acertar siempre. De hecho, en la importación de la web publicada acertó 49 de 50: MAIL-002, que reclama un cargo por cancelación, fue a Reservas con confianza media y no a Facturación. Resultados en `eval/resultados/`; se repite con `npm run eval -- --runs 3 --sin-reserva`.
 
 **Prompt** (`src/nucleo/dominio/prompt.ts`). Define qué entra y qué no en cada equipo, la regla de «quién actúa primero» con sus casos frontera, y seis ejemplos inventados. La primera versión acertaba 49 de 50, pero tenía reglas calcadas de los correos de prueba; se reescribió con reglas generales. No contiene ningún correo del conjunto, y la aplicación nunca lee las etiquetas.
 
-**Esquema** (`clasificacion.ts`). Evidencias → motivo → categoría → alternativa → confianza → urgente → resumen → intento de dar órdenes. El orden es intencionado: el modelo justifica antes de decidir. Las evidencias que no aparecen literalmente en el correo se descartan; las que sí, se subrayan en la carta.
+**Esquema** (`clasificacion.ts`). Evidencias → motivo → categoría → alternativa → confianza → urgente → resumen → intento de dar órdenes. El orden es intencionado: el modelo justifica antes de decidir. Las evidencias que no aparecen literalmente en el correo se descartan; las que están en el cuerpo se subrayan en la carta.
 
 **Confianza.** El modelo siempre propone categoría.
 
@@ -97,8 +97,8 @@ El reintento automático necesita la web desplegada, el mismo `COLA_SECRET` en l
 
 Lo he desarrollado con Claude Code. La IA ha escrito el código, los tests y el borrador de este README; las decisiones importantes son mías.
 
-- **Decidí yo:** modelo de datos y permisos, proveedor, que el modelo proponga siempre y las dudas vayan a revisión, las etiquetas, la dirección visual y qué quedaba fuera. Los ajustes finos (tiempos de espera, redacción del prompt, elección entre los modelos candidatos) los propuso la IA con las mediciones delante. Pedí que los fallos se reintentaran solos y una arquitectura hexagonal (aplicada en versión ligera).
-- **Corregí su propuesta:** la IA planteaba que el admin no moviera tickets y decidí que sí. También rechacé bloquear el cambio de contraseña de las cuentas de demostración.
+- **Decidí yo:** modelo de datos y permisos, proveedor, que el modelo proponga siempre y solo la confianza baja vaya a revisión, las etiquetas, la dirección visual y qué quedaba fuera. Los ajustes finos (tiempos de espera, redacción del prompt, elección entre los modelos candidatos) los propuso la IA con las mediciones delante. Pedí que los fallos se reintentaran solos y una arquitectura hexagonal (aplicada en versión ligera).
+- **Corregí su propuesta:** la IA planteaba que el admin no moviera tickets y decidí que sí. Mandaba también a revisión la confianza media y lo quité al probar la web: eran 28 de 50 correos. También rechacé bloquear el cambio de contraseña de las cuentas de demostración.
 - **Un agente construía y otro revisaba sin tocar el código.** Así aparecieron fallos que los tests no veían: un prompt calcado de los correos de prueba, una evaluación que atribuía al modelo principal aciertos del de reserva, y una comprobación de «otro lo movió antes» que se saltaba con un valor nulo.
 
 ## Qué he dejado fuera
@@ -112,6 +112,6 @@ Lo he desarrollado con Claude Code. La IA ha escrito el código, los tests y el 
 ## Con más tiempo
 
 1. Medir con correos nuevos, etiquetados por las propias responsables.
-2. Usar las correcciones del admin como medida continua del acierto, y con ellas bajar cuántos van a revisión.
-3. Un proveedor de pago: el acceso gratuito de NVIDIA es para pruebas, y durante el desarrollo dos de los tres modelos dejaron de responder.
+2. Usar las correcciones del admin como medida continua del acierto, y con ellas decidir qué tickets de confianza media conviene revisar.
+3. Un proveedor de pago: el acceso gratuito de NVIDIA es para pruebas, y durante el desarrollo dos de los cuatro modelos candidatos no respondían o dejaron de hacerlo.
 4. Tiempo real en los tableros y paginación.
